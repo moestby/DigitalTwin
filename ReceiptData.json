@@ -1,0 +1,1743 @@
+[
+  {
+    "id": "2bc2529c-9911-4625-9dfb-5e927449afb0",
+    "orderNo": null,
+    "receiptNo": "9229745080",
+    "currency": "NOK",
+    "price": 3290,
+    "issuedAt": "2025-03-25T00:00:00.000Z",
+    "retailerName": "Elkjøp",
+    "createdAt": "2025-03-25T11:02:35.484Z",
+    "files": [
+      "IgnoredReceipts/Elkjp__2025-03-25",
+      "Receipts/Elkjp__2025-03-25"
+    ],
+    "digitalTwins": [
+      {
+        "id": "e4ddfcfb-83dd-41eb-b639-06384ccae9af",
+        "displayName": "Kenwood Chef XL kjøkkenmaskin KVL4100W (hvit)",
+        "productDetails": {
+          "brandName": "Kenwood",
+          "name": "Chef XL kjøkkenmaskin KVL4100W (hvit)",
+          "color": "Hvit",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 3290,
+        "quantity": 1,
+        "receiptId": "2bc2529c-9911-4625-9dfb-5e927449afb0",
+        "userNote": null,
+        "createdAt": "2025-03-25T11:02:41.880Z",
+        "tags": [
+          "Hvitevarer"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "e3ddfd1d-406c-448f-807b-eb8bf3dfefb9",
+    "orderNo": "373465624",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 718.2,
+    "issuedAt": "2024-11-29T10:27:11.000Z",
+    "retailerName": "Clas Ohlson",
+    "createdAt": "2025-01-14T15:37:04.090Z",
+    "files": [
+      "Receipts/Clas_Ohlson__2024-11-29"
+    ],
+    "digitalTwins": [
+      {
+        "id": "e4ffa57c-3472-4fa0-b6a5-a2f0f1241010",
+        "displayName": "MILL Smart Wi-Fi Plug termostat til varmeovn",
+        "productDetails": {
+          "brandName": "MILL",
+          "name": "Smart Wi-Fi Plug termostat til varmeovn",
+          "color": null,
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 798,
+        "quantity": 2,
+        "receiptId": "e3ddfd1d-406c-448f-807b-eb8bf3dfefb9",
+        "userNote": null,
+        "createdAt": "2025-01-14T15:37:16.015Z",
+        "tags": null,
+        "images": [
+          "UploadedTwinImages/MILL_Smart_WiFi_Plug_termostat_til_varmeovn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "058b29e8-5208-4d7b-a8bd-6ad33812d263",
+    "orderNo": "59567763",
+    "receiptNo": "1148084",
+    "currency": "NOK",
+    "price": 498,
+    "issuedAt": "2024-11-24T00:00:00.000Z",
+    "retailerName": "Proshop",
+    "createdAt": "2024-12-10T15:24:32.345Z",
+    "files": [
+      "Receipts/Proshop__2024-11-24",
+      "IgnoredReceipts/Proshop__2024-11-24"
+    ],
+    "digitalTwins": [
+      {
+        "id": "f207ac26-2348-4d41-8b13-e9e0d5e3acb4",
+        "displayName": "Aqara Hub M1S",
+        "productDetails": {
+          "brandName": "Aqara",
+          "name": "Hub M1S",
+          "color": null,
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": "RETURNED",
+        "isInTrash": false,
+        "currency": null,
+        "price": 399,
+        "quantity": 1,
+        "receiptId": "058b29e8-5208-4d7b-a8bd-6ad33812d263",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:47.465Z",
+        "tags": null,
+        "images": [
+          "UploadedTwinImages/Aqara_Hub_M1S"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c8fe0843-d7d8-4774-978e-07dce02e8752",
+    "orderNo": "493426",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 598,
+    "issuedAt": "2024-11-18T00:00:00.000Z",
+    "retailerName": "Hekta på Tur",
+    "createdAt": "2024-12-10T15:24:32.795Z",
+    "files": [
+      "Receipts/Hekta_p_Tur__2024-11-18"
+    ],
+    "digitalTwins": [
+      {
+        "id": "10c449e9-b6df-4bd7-b8ac-e3e46f9e7081",
+        "displayName": "G-Max G-Max Ski Rack XL",
+        "productDetails": {
+          "brandName": "G-Max",
+          "name": "G-Max Ski Rack XL",
+          "color": null,
+          "gender": null,
+          "size": "XL"
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 499,
+        "quantity": 1,
+        "receiptId": "c8fe0843-d7d8-4774-978e-07dce02e8752",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:56.074Z",
+        "tags": [
+          "Utendørs",
+          "Semelengvegen 23"
+        ],
+        "images": [
+          "UploadedTwinImages/GMax_GMax_Ski_Rack_XL"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "58018b4a-088b-42e3-8b39-49b10df61d80",
+    "orderNo": "16235563-688440",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 4598,
+    "issuedAt": "2024-10-23T00:00:00.000Z",
+    "retailerName": "Clas Ohlson",
+    "createdAt": "2024-11-01T16:11:55.149Z",
+    "files": [
+      "Receipts/Clas_Ohlson__2024-10-23"
+    ],
+    "digitalTwins": [
+      {
+        "id": "02794bf0-1ab5-4964-8e41-a73c7f48c112",
+        "displayName": "RYOBI R18GN18-0 dykkertpistol 18 V One+",
+        "productDetails": {
+          "brandName": "RYOBI",
+          "name": "R18GN18-0 dykkertpistol 18 V One+",
+          "color": null,
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": "OTHER",
+        "isInTrash": false,
+        "currency": null,
+        "price": 2999,
+        "quantity": 2,
+        "receiptId": "58018b4a-088b-42e3-8b39-49b10df61d80",
+        "userNote": null,
+        "createdAt": "2024-11-04T11:10:20.109Z",
+        "tags": null,
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "c223be3d-f3ae-494f-8e35-35e7da1ce0c2",
+    "orderNo": null,
+    "receiptNo": "00000P1303000040020",
+    "currency": "NOK",
+    "price": 1249.12,
+    "issuedAt": "2024-10-01T00:00:00.000Z",
+    "retailerName": "Megaflis",
+    "createdAt": "2024-12-10T15:24:32.362Z",
+    "files": [
+      "Receipts/Megaflis__2024-10-01",
+      "IgnoredReceipts/Megaflis__2024-10-01"
+    ],
+    "digitalTwins": [
+      {
+        "id": "f310e9f7-a7af-44f5-bdf5-322a9b140c7a",
+        "displayName": "Mira 4180 PRIMER 1L",
+        "productDetails": {
+          "brandName": "Mira",
+          "name": "4180 PRIMER 1L",
+          "color": null,
+          "gender": null,
+          "size": "1L"
+        },
+        "archiveStatus": "OTHER",
+        "isInTrash": false,
+        "currency": null,
+        "price": 169,
+        "quantity": 1,
+        "receiptId": "c223be3d-f3ae-494f-8e35-35e7da1ce0c2",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:48.427Z",
+        "tags": null,
+        "images": []
+      },
+      {
+        "id": "ad4773c5-c37f-477d-850f-b50899a1d6a9",
+        "displayName": "Mira CLASSIC 121 MØRK GRÅ 5 KG",
+        "productDetails": {
+          "brandName": "Mira",
+          "name": "CLASSIC 121 MØRK GRÅ 5 KG",
+          "color": "MØRK GRÅ",
+          "gender": null,
+          "size": "5 KG"
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 129,
+        "quantity": 1,
+        "receiptId": "c223be3d-f3ae-494f-8e35-35e7da1ce0c2",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:48.427Z",
+        "tags": [
+          "Hvitevarer"
+        ],
+        "images": []
+      },
+      {
+        "id": "a9003cee-66e5-460d-b15d-75cc57e4fa57",
+        "displayName": "Cifre NEXUS PEARL 60X60",
+        "productDetails": {
+          "brandName": "Cifre",
+          "name": "NEXUS PEARL 60X60",
+          "color": "Grå",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 573.12,
+        "quantity": 2,
+        "receiptId": "c223be3d-f3ae-494f-8e35-35e7da1ce0c2",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:48.427Z",
+        "tags": [
+          "Kunst og tepper"
+        ],
+        "images": []
+      },
+      {
+        "id": "708baca7-3f61-4e12-b634-732adedca04d",
+        "displayName": "Mira 3130 SUPERFIX 15KG",
+        "productDetails": {
+          "brandName": "Mira",
+          "name": "3130 SUPERFIX 15KG",
+          "color": "Hvit",
+          "gender": null,
+          "size": "15KG"
+        },
+        "archiveStatus": "OTHER",
+        "isInTrash": false,
+        "currency": null,
+        "price": 319,
+        "quantity": 1,
+        "receiptId": "c223be3d-f3ae-494f-8e35-35e7da1ce0c2",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:48.427Z",
+        "tags": null,
+        "images": []
+      },
+      {
+        "id": "68b9c23c-ec31-4e1a-9547-fdbe949ea219",
+        "displayName": "Nobrand FUGESNOR 3MM 20M",
+        "productDetails": {
+          "brandName": "Nobrand",
+          "name": "FUGESNOR 3MM 20M",
+          "color": null,
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": "OTHER",
+        "isInTrash": false,
+        "currency": null,
+        "price": 59,
+        "quantity": 1,
+        "receiptId": "c223be3d-f3ae-494f-8e35-35e7da1ce0c2",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:48.427Z",
+        "tags": null,
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "3ac18b40-53f7-44ba-9bef-496e0a98ce20",
+    "orderNo": "8995400",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 670,
+    "issuedAt": "2024-07-05T00:00:00.000Z",
+    "retailerName": "Kjell & Company",
+    "createdAt": "2025-01-14T15:37:58.593Z",
+    "files": [
+      "Receipts/Kjell__Company__2024-07-05"
+    ],
+    "digitalTwins": [
+      {
+        "id": "070e1555-1c48-472a-9b9e-f0b3a96b29bd",
+        "displayName": "Philips Hue White Smart LED-pære GU10 400 lm 2-pk.",
+        "productDetails": {
+          "brandName": "Philips Hue",
+          "name": "White Smart LED-pære GU10 400 lm 2-pk.",
+          "color": null,
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 670,
+        "quantity": 2,
+        "receiptId": "3ac18b40-53f7-44ba-9bef-496e0a98ce20",
+        "userNote": null,
+        "createdAt": "2025-01-14T15:38:57.552Z",
+        "tags": null,
+        "images": [
+          "UploadedTwinImages/Philips_Hue_White_Smart_LEDpre_GU10_400_lm_2pk"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "00b32430-ec73-43c3-a798-2d50b830b106",
+    "orderNo": "E-NO20269310",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 4794,
+    "issuedAt": "2024-05-18T00:00:00.000Z",
+    "retailerName": "Trademax",
+    "createdAt": "2024-07-17T09:22:24.280Z",
+    "files": [
+      "Receipts/Trademax__2024-05-18"
+    ],
+    "digitalTwins": [
+      {
+        "id": "6036dcc9-5ceb-4296-8a56-b88289378540",
+        "displayName": "Thor Thor Spisebord 140 cm Rundt Utemøbel",
+        "productDetails": {
+          "brandName": "Thor",
+          "name": "Thor Spisebord 140 cm Rundt Utemøbel",
+          "color": "Hvit",
+          "gender": null,
+          "size": "140"
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 3999,
+        "quantity": 1,
+        "receiptId": "00b32430-ec73-43c3-a798-2d50b830b106",
+        "userNote": null,
+        "createdAt": "2024-07-17T09:22:42.811Z",
+        "tags": [
+          "Utendørs"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "dd583495-5e0f-4947-b869-9d5ee57fbcff",
+    "orderNo": "56931227",
+    "receiptNo": "972639",
+    "currency": "NOK",
+    "price": 838,
+    "issuedAt": "2024-02-21T00:00:00.000Z",
+    "retailerName": "Proshop",
+    "createdAt": "2024-12-10T15:24:36.461Z",
+    "files": [
+      "IgnoredReceipts/Proshop__2024-02-21",
+      "Receipts/Proshop__2024-02-21"
+    ],
+    "digitalTwins": [
+      {
+        "id": "e1e35265-bfe1-4e91-84cc-161d3df801e2",
+        "displayName": "Aeotec Siren 6",
+        "productDetails": {
+          "brandName": "Aeotec",
+          "name": "Siren 6",
+          "color": null,
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": "RETURNED",
+        "isInTrash": false,
+        "currency": null,
+        "price": 739,
+        "quantity": 1,
+        "receiptId": "dd583495-5e0f-4947-b869-9d5ee57fbcff",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:51.731Z",
+        "tags": null,
+        "images": [
+          "UploadedTwinImages/Aeotec_Siren_6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1e332416-68a7-4392-98f0-ec5dda37f114",
+    "orderNo": "1000402903",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 1946,
+    "issuedAt": "2023-12-04T00:00:00.000Z",
+    "retailerName": "Glass og Interiør",
+    "createdAt": "2025-01-07T15:32:25.178Z",
+    "files": [
+      "Receipts/Glass_og_Interir__2023-12-04"
+    ],
+    "digitalTwins": [
+      {
+        "id": "f5bb8be7-1efb-49fe-bc4d-e067ab7de19a",
+        "displayName": "Royal Copenhagen Figurine Isbjørn, gående 14 cm",
+        "productDetails": {
+          "brandName": "Royal Copenhagen",
+          "name": "Figurine Isbjørn, gående 14 cm",
+          "color": null,
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 1946,
+        "quantity": 1,
+        "receiptId": "1e332416-68a7-4392-98f0-ec5dda37f114",
+        "userNote": null,
+        "createdAt": "2025-01-07T15:32:43.018Z",
+        "tags": null,
+        "images": [
+          "UploadedTwinImages/Royal_Copenhagen_Figurine_Isbjrn_gende_14_cm"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "953ac673-58cd-430b-ad08-62190272cf33",
+    "orderNo": "NN0004119838",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 1164,
+    "issuedAt": "2023-12-02T00:00:00.000Z",
+    "retailerName": "Nordic Nest",
+    "createdAt": "2025-01-07T15:32:23.748Z",
+    "files": [
+      "Receipts/Nordic_Nest__2023-12-02"
+    ],
+    "digitalTwins": [
+      {
+        "id": "7bcf3a27-8178-41d0-90f0-f12c4f3a0702",
+        "displayName": "Riedel Riedel Veloce Pinot Noir-Nebbiolo vinglass 2-pakning, 76,8 cl",
+        "productDetails": {
+          "brandName": "Riedel",
+          "name": "Riedel Veloce Pinot Noir-Nebbiolo vinglass 2-pakning, 76,8 cl",
+          "color": null,
+          "gender": null,
+          "size": "76,8 cl"
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 1164,
+        "quantity": 2,
+        "receiptId": "953ac673-58cd-430b-ad08-62190272cf33",
+        "userNote": null,
+        "createdAt": "2025-01-07T15:32:38.182Z",
+        "tags": null,
+        "images": [
+          "UploadedTwinImages/Riedel_Riedel_Veloce_Pinot_NoirNebbiolo_vinglass_2pakning_768_cl"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6e90f4c5-2ae5-4c92-bf6b-28c2931419b5",
+    "orderNo": null,
+    "receiptNo": "9167636246",
+    "currency": "NOK",
+    "price": 639,
+    "issuedAt": "2023-10-14T00:00:00.000Z",
+    "retailerName": "Elkjøp",
+    "createdAt": "2024-12-10T15:24:24.323Z",
+    "files": [
+      "IgnoredReceipts/Elkjp__2023-10-14",
+      "Receipts/Elkjp__2023-10-14"
+    ],
+    "digitalTwins": [
+      {
+        "id": "dd6c07e4-a57a-4846-906a-32544855b7ad",
+        "displayName": "Google Chromecast med Google TV",
+        "productDetails": {
+          "brandName": "Google",
+          "name": "Chromecast med Google TV",
+          "color": "Snø",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 639,
+        "quantity": 1,
+        "receiptId": "6e90f4c5-2ae5-4c92-bf6b-28c2931419b5",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:34.232Z",
+        "tags": [
+          "Electronics"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "0a227013-e030-44d2-bb4d-3a229deb8683",
+    "orderNo": "2108989430",
+    "receiptNo": "2108989430",
+    "currency": "NOK",
+    "price": 639,
+    "issuedAt": "2023-10-14T00:00:00.000Z",
+    "retailerName": "Elkjøp",
+    "createdAt": "2024-02-12T15:18:54.204Z",
+    "files": [
+      "IgnoredReceipts/Elkjp__2023-10-14__1",
+      "Receipts/Elkjp__2023-10-14__1"
+    ],
+    "digitalTwins": [
+      {
+        "id": "0c8c827c-d7a7-436a-90d3-9b786d384391",
+        "displayName": "Google Chromecast med Google TV",
+        "productDetails": {
+          "brandName": "Google",
+          "name": "Chromecast med Google TV",
+          "color": "Snø",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 639,
+        "quantity": 1,
+        "receiptId": "0a227013-e030-44d2-bb4d-3a229deb8683",
+        "userNote": null,
+        "createdAt": "2024-09-10T11:01:40.352Z",
+        "tags": [
+          "Electronics"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "08431cdd-2d5a-44d8-9e55-eca84d581bfb",
+    "orderNo": "2108989430",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 639,
+    "issuedAt": "2023-10-14T00:00:00.000Z",
+    "retailerName": "Elkjøp",
+    "createdAt": "2023-10-17T14:30:40.020Z",
+    "files": [
+      "Receipts/Elkjp__2023-10-14__2"
+    ],
+    "digitalTwins": [
+      {
+        "id": "392df7d6-62fa-460b-b7fc-ccdcb214902a",
+        "displayName": "Google Chromecast med Google TV",
+        "productDetails": {
+          "brandName": "Google",
+          "name": "Chromecast med Google TV",
+          "color": "Snø",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 639,
+        "quantity": 1,
+        "receiptId": "08431cdd-2d5a-44d8-9e55-eca84d581bfb",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:34:05.194Z",
+        "tags": [
+          "Electronics"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "a6731e7c-1f27-4451-97fc-e1363db22f86",
+    "orderNo": "222679833",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 399,
+    "issuedAt": "2023-09-18T00:00:00.000Z",
+    "retailerName": "Obs Bygg",
+    "createdAt": "2025-01-07T15:32:25.784Z",
+    "files": [
+      "Receipts/Obs_Bygg__2023-09-18"
+    ],
+    "digitalTwins": [
+      {
+        "id": "5cf3c9a7-8f59-4c04-8905-f20b4168a6d6",
+        "displayName": "MILL WIFI3 ADAPTER OVN",
+        "productDetails": {
+          "brandName": "MILL",
+          "name": "WIFI3 ADAPTER OVN",
+          "color": null,
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": "OTHER",
+        "isInTrash": false,
+        "currency": null,
+        "price": 399,
+        "quantity": 1,
+        "receiptId": "a6731e7c-1f27-4451-97fc-e1363db22f86",
+        "userNote": null,
+        "createdAt": "2025-01-07T15:32:45.859Z",
+        "tags": null,
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "95f578c1-a29c-4284-925a-7556b281dd14",
+    "orderNo": "4710002",
+    "receiptNo": "000592139",
+    "currency": "NOK",
+    "price": 2694,
+    "issuedAt": "2023-09-09T00:00:00.000Z",
+    "retailerName": "Bohus",
+    "createdAt": "2024-12-10T15:24:38.139Z",
+    "files": [
+      "Receipts/Bohus__2023-09-09"
+    ],
+    "digitalTwins": [
+      {
+        "id": "ff2de0df-93fa-4528-8e93-0756966d6b70",
+        "displayName": "Cura of Sweden CURA PEARL ECO Vektdyne 11 kg",
+        "productDetails": {
+          "brandName": "Cura of Sweden",
+          "name": "CURA PEARL ECO Vektdyne 11 kg",
+          "color": "Hvit",
+          "gender": null,
+          "size": "135x200"
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 1795,
+        "quantity": 1,
+        "receiptId": "95f578c1-a29c-4284-925a-7556b281dd14",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:45.981Z",
+        "tags": [
+          "Clothing"
+        ],
+        "images": []
+      },
+      {
+        "id": "b552837d-bdc7-46dd-9c14-567199cd2abd",
+        "displayName": "Cura of Sweden CURA PEARL ECO Vektdyne 7 kg",
+        "productDetails": {
+          "brandName": "Cura of Sweden",
+          "name": "CURA PEARL ECO Vektdyne 7 kg",
+          "color": "Hvit",
+          "gender": null,
+          "size": "135x200"
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 3590,
+        "quantity": 2,
+        "receiptId": "95f578c1-a29c-4284-925a-7556b281dd14",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:45.981Z",
+        "tags": [
+          "Clothing"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "64b83b7b-f33e-4e45-b776-7b65ede838c7",
+    "orderNo": "888341",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 746,
+    "issuedAt": "2023-09-05T22:00:00.000Z",
+    "retailerName": null,
+    "createdAt": "2023-10-17T14:27:09.976Z",
+    "files": [
+      "Receipts/Unknown_Retailer__2023-09-06"
+    ],
+    "digitalTwins": [
+      {
+        "id": "a30de25b-3220-4d7f-902f-9412d67085ff",
+        "displayName": "Nest Google Nest Hub 2. generasjon (chalk)",
+        "productDetails": {
+          "brandName": "Nest",
+          "name": "Google Nest Hub 2. generasjon (chalk)",
+          "color": "Hvit",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 746,
+        "quantity": 1,
+        "receiptId": "64b83b7b-f33e-4e45-b776-7b65ede838c7",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:40:04.129Z",
+        "tags": [
+          "Electronics"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "52653e7b-5b83-4ab8-acf2-594fe00e51fa",
+    "orderNo": null,
+    "receiptNo": "216825806",
+    "currency": "NOK",
+    "price": 4999,
+    "issuedAt": "2023-08-28T00:00:00.000Z",
+    "retailerName": "Power",
+    "createdAt": "2023-10-17T14:35:31.884Z",
+    "files": [
+      "Receipts/Power__2023-08-28"
+    ],
+    "digitalTwins": [
+      {
+        "id": "3dad5bd4-880b-47bc-99c1-dc58597172de",
+        "displayName": "Electrolux 600-SERIEN EW6C427P1 TØRKETROMMEL",
+        "productDetails": {
+          "brandName": "Electrolux",
+          "name": "600-SERIEN EW6C427P1 TØRKETROMMEL",
+          "color": "Hvit",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 4999,
+        "quantity": 1,
+        "receiptId": "52653e7b-5b83-4ab8-acf2-594fe00e51fa",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:41:37.729Z",
+        "tags": [
+          "Hvitevarer"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "f23e7962-35fb-4453-9c86-4106ff2b1b02",
+    "orderNo": "215966503",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 1170,
+    "issuedAt": "2023-04-13T00:00:00.000Z",
+    "retailerName": "Power",
+    "createdAt": "2024-12-10T15:24:27.866Z",
+    "files": [
+      "Receipts/Power__2023-04-13"
+    ],
+    "digitalTwins": [
+      {
+        "id": "7ef2c77e-8ce7-4d1a-8d05-b8cb6cc72a86",
+        "displayName": "Fibaro Dør og vindussensor 2 Hvit Z-Wave",
+        "productDetails": {
+          "brandName": "Fibaro",
+          "name": "Dør og vindussensor 2 Hvit Z-Wave",
+          "color": "Hvit",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": "OTHER",
+        "isInTrash": false,
+        "currency": null,
+        "price": 1170,
+        "quantity": 3,
+        "receiptId": "f23e7962-35fb-4453-9c86-4106ff2b1b02",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:34.931Z",
+        "tags": null,
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "c098c828-75ee-459e-ac53-8a67b96ca206",
+    "orderNo": "864561",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": null,
+    "issuedAt": "2023-02-05T23:00:00.000Z",
+    "retailerName": null,
+    "createdAt": "2023-10-17T14:28:00.013Z",
+    "files": [
+      "Receipts/Unknown_Retailer__2023-02-06"
+    ],
+    "digitalTwins": [
+      {
+        "id": "625feaaa-9231-49e2-ac49-318d48027513",
+        "displayName": "Netatmo NWS01-EC",
+        "productDetails": {
+          "brandName": "Netatmo",
+          "name": "NWS01-EC",
+          "color": "Aluminium",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 1495,
+        "quantity": 1,
+        "receiptId": "c098c828-75ee-459e-ac53-8a67b96ca206",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:40:08.024Z",
+        "tags": [
+          "Electronics"
+        ],
+        "images": []
+      },
+      {
+        "id": "3ca75db3-ea06-4236-a01f-0bf49afb945f",
+        "displayName": "Netatmo SMART VÆRSTASJONSBESKYTTELSE",
+        "productDetails": {
+          "brandName": "Netatmo",
+          "name": "SMART VÆRSTASJONSBESKYTTELSE",
+          "color": "Hvit",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 435,
+        "quantity": 1,
+        "receiptId": "c098c828-75ee-459e-ac53-8a67b96ca206",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:40:08.024Z",
+        "tags": [
+          "Electronics"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "be9e0025-faa6-4d13-bfd7-c7ae585c87cd",
+    "orderNo": "1000302652",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 1274.25,
+    "issuedAt": "2022-11-30T00:00:00.000Z",
+    "retailerName": "Glass og Interiør",
+    "createdAt": "2025-01-07T15:32:35.917Z",
+    "files": [
+      "Receipts/Glass_og_Interir__2022-11-30"
+    ],
+    "digitalTwins": [
+      {
+        "id": "39e7d1e0-65a9-4c76-9d1e-fd28a815522b",
+        "displayName": "Stelton EM77 vannkoker 1,5L stål",
+        "productDetails": {
+          "brandName": "Stelton",
+          "name": "EM77 vannkoker 1,5L stål",
+          "color": "Steel",
+          "gender": null,
+          "size": "1,5 l"
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 1274.25,
+        "quantity": 1,
+        "receiptId": "be9e0025-faa6-4d13-bfd7-c7ae585c87cd",
+        "userNote": null,
+        "createdAt": "2025-01-07T15:32:41.658Z",
+        "tags": null,
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "ddf6e8cb-dcab-44de-9001-023d9905fe0f",
+    "orderNo": "ORDER-7732363",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 1488,
+    "issuedAt": "2022-11-29T00:00:00.000Z",
+    "retailerName": "Bakeren og Kokken",
+    "createdAt": "2025-01-07T15:32:30.902Z",
+    "files": [
+      "Receipts/Bakeren_og_Kokken__2022-11-29",
+      "IgnoredReceipts/Bakeren_og_Kokken__2022-11-29"
+    ],
+    "digitalTwins": []
+  },
+  {
+    "id": "b0a0e13e-dab5-4de2-b937-458b26c02adf",
+    "orderNo": "1323716699",
+    "receiptNo": "NOINV22000000549245",
+    "currency": "NOK",
+    "price": 5399,
+    "issuedAt": "2022-11-29T00:00:00.000Z",
+    "retailerName": "IKEA",
+    "createdAt": "2024-12-10T15:24:28.466Z",
+    "files": [
+      "IgnoredReceipts/IKEA__2022-11-29",
+      "Receipts/IKEA__2022-11-29"
+    ],
+    "digitalTwins": [
+      {
+        "id": "65d6a041-91d9-4de6-abef-faf1080e9774",
+        "displayName": "IKEA BEJUBLAD Induksjonstopp - IKEA 500 hvit 58 cm",
+        "productDetails": {
+          "brandName": "IKEA",
+          "name": "BEJUBLAD Induksjonstopp - IKEA 500 hvit 58 cm",
+          "color": "IKEA 500 hvit",
+          "gender": null,
+          "size": "58 cm"
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 5300,
+        "quantity": 1,
+        "receiptId": "b0a0e13e-dab5-4de2-b937-458b26c02adf",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:39.924Z",
+        "tags": [
+          "Hvitevarer"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "4b84677b-701c-4960-85a3-dc633a73c400",
+    "orderNo": "9131831394",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 209,
+    "issuedAt": "2022-11-29T00:00:00.000Z",
+    "retailerName": "Elkjøp",
+    "createdAt": "2024-12-10T15:24:27.039Z",
+    "files": [
+      "IgnoredReceipts/Elkjp__2022-11-29",
+      "Receipts/Elkjp__2022-11-29"
+    ],
+    "digitalTwins": [
+      {
+        "id": "c7bc8cc9-e3e1-4167-b019-b1c66890b30b",
+        "displayName": "Nordic Quality avløpsslange (1,4-4 m) 252003",
+        "productDetails": {
+          "brandName": "Nordic Quality",
+          "name": "avløpsslange (1,4-4 m) 252003",
+          "color": "Grå",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": "OTHER",
+        "isInTrash": false,
+        "currency": null,
+        "price": 209,
+        "quantity": 1,
+        "receiptId": "4b84677b-701c-4960-85a3-dc633a73c400",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:33.307Z",
+        "tags": null,
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "968849a1-174c-4aa0-a206-44635ac8e6ca",
+    "orderNo": "2105172825",
+    "receiptNo": "2105172825",
+    "currency": "NOK",
+    "price": 209,
+    "issuedAt": "2022-11-29T00:00:00.000Z",
+    "retailerName": "Elkjøp",
+    "createdAt": "2024-02-12T15:18:54.204Z",
+    "files": [
+      "Receipts/Elkjp__2022-11-29__1",
+      "IgnoredReceipts/Elkjp__2022-11-29__1"
+    ],
+    "digitalTwins": []
+  },
+  {
+    "id": "3575ee53-007a-4eb0-8551-e12387fb7a8b",
+    "orderNo": "546622",
+    "receiptNo": "103883",
+    "currency": "NOK",
+    "price": 5688,
+    "issuedAt": "2022-11-15T00:00:00.000Z",
+    "retailerName": "Lampemesteren",
+    "createdAt": "2024-12-10T15:24:42.301Z",
+    "files": [
+      "Receipts/Lampemesteren__2022-11-15",
+      "IgnoredReceipts/Lampemesteren__2022-11-15"
+    ],
+    "digitalTwins": [
+      {
+        "id": "94bb47e5-fa27-4c8a-a636-4f93d44fb2c5",
+        "displayName": "Flos Button Mini Taklampe/Vegglampe Glass - Flos",
+        "productDetails": {
+          "brandName": "Flos",
+          "name": "Button Mini Taklampe/Vegglampe Glass - Flos",
+          "color": null,
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 5688,
+        "quantity": 3,
+        "receiptId": "3575ee53-007a-4eb0-8551-e12387fb7a8b",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:25:03.151Z",
+        "tags": [
+          "Lamper"
+        ],
+        "images": [
+          "UploadedTwinImages/Flos_Button_Mini_TaklampeVegglampe_Glass__Flos"
+        ]
+      },
+      {
+        "id": "8f8af8f0-662b-4521-a77f-9ee0b7ce9c9d",
+        "displayName": "Lindby Pære LED 3W (330lm) G9",
+        "productDetails": {
+          "brandName": "Lindby",
+          "name": "Pære LED 3W (330lm) G9",
+          "color": null,
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": "OTHER",
+        "isInTrash": false,
+        "currency": null,
+        "price": null,
+        "quantity": 3,
+        "receiptId": "3575ee53-007a-4eb0-8551-e12387fb7a8b",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:25:03.151Z",
+        "tags": null,
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "af21542e-c0d1-43e3-acee-28e9c281b125",
+    "orderNo": "106074535",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 11594.56,
+    "issuedAt": "2022-10-27T00:00:00.000Z",
+    "retailerName": "Bauhaus",
+    "createdAt": "2024-12-10T15:24:41.923Z",
+    "files": [
+      "Receipts/Bauhaus__2022-10-27",
+      "IgnoredReceipts/Bauhaus__2022-10-27"
+    ],
+    "digitalTwins": [
+      {
+        "id": "d88071d5-8edb-459c-8634-d71e036d8a5b",
+        "displayName": "KÄHRS PARKETTGULV EIK VERONA KÄHRS 2-STAV MATTLAKK 15X200X2423MM",
+        "productDetails": {
+          "brandName": "KÄHRS",
+          "name": "PARKETTGULV EIK VERONA KÄHRS 2-STAV MATTLAKK 15X200X2423MM",
+          "color": "EIK",
+          "gender": null,
+          "size": "2-STAV"
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 11395.56,
+        "quantity": 4,
+        "receiptId": "af21542e-c0d1-43e3-acee-28e9c281b125",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:57.378Z",
+        "tags": [
+          "Møbler - 2.etasje"
+        ],
+        "images": []
+      },
+      {
+        "id": "d2c9f0a1-8f30-470b-83f1-6ebf69ce3316",
+        "displayName": "MATTLAKK 15X200X2423MM",
+        "productDetails": {
+          "brandName": null,
+          "name": "MATTLAKK 15X200X2423MM",
+          "color": null,
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": "OTHER",
+        "isInTrash": false,
+        "currency": null,
+        "price": null,
+        "quantity": 1,
+        "receiptId": "af21542e-c0d1-43e3-acee-28e9c281b125",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:57.378Z",
+        "tags": null,
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "b7fa7c80-d482-4d37-96f2-e173d5ceb44c",
+    "orderNo": "SW510583695",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 579,
+    "issuedAt": "2022-10-18T00:00:00.000Z",
+    "retailerName": "Swix",
+    "createdAt": "2024-12-10T15:24:42.088Z",
+    "files": [
+      "Receipts/Swix__2022-10-18"
+    ],
+    "digitalTwins": [
+      {
+        "id": "79b7f389-51f8-4f06-beaa-4808b89fb63a",
+        "displayName": "Swix Motion Adventure pant",
+        "productDetails": {
+          "brandName": "Swix",
+          "name": "Motion Adventure pant",
+          "color": "75100/Dark navy",
+          "gender": "male",
+          "size": "XXL"
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 500,
+        "quantity": 1,
+        "receiptId": "b7fa7c80-d482-4d37-96f2-e173d5ceb44c",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:48.089Z",
+        "tags": [
+          "Leisure"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "4c9978b8-8552-485a-964b-106310507654",
+    "orderNo": "9125303520",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 28647,
+    "issuedAt": "2022-10-14T00:00:00.000Z",
+    "retailerName": "Elkjøp",
+    "createdAt": "2024-12-10T15:24:24.557Z",
+    "files": [
+      "Receipts/Elkjp__2022-10-14",
+      "IgnoredReceipts/Elkjp__2022-10-14"
+    ],
+    "digitalTwins": [
+      {
+        "id": "d7dd278c-5dba-44b8-8be6-cbb960f1c96a",
+        "displayName": "Siemens oppvaskmaskin SN65ZX00AE helintegrert",
+        "productDetails": {
+          "brandName": "Siemens",
+          "name": "oppvaskmaskin SN65ZX00AE helintegrert",
+          "color": "Ikke opplyst",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 9596,
+        "quantity": 1,
+        "receiptId": "4c9978b8-8552-485a-964b-106310507654",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:36.388Z",
+        "tags": [
+          "Hvitevarer"
+        ],
+        "images": []
+      },
+      {
+        "id": "589f41de-55e3-450c-9767-7d66397c55d8",
+        "displayName": "Siemens kjøleskap/fryser KI86SAFE0 innebygd",
+        "productDetails": {
+          "brandName": "Siemens",
+          "name": "kjøleskap/fryser KI86SAFE0 innebygd",
+          "color": "Hvit",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 11556,
+        "quantity": 1,
+        "receiptId": "4c9978b8-8552-485a-964b-106310507654",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:36.388Z",
+        "tags": [
+          "Hvitevarer"
+        ],
+        "images": []
+      },
+      {
+        "id": "12da0f4a-5992-4d9a-a392-c0e9265643f9",
+        "displayName": "Siemens iQ500 stekeovn HB538ABW6S",
+        "productDetails": {
+          "brandName": "Siemens",
+          "name": "iQ500 stekeovn HB538ABW6S",
+          "color": "Hvit",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 6796,
+        "quantity": 1,
+        "receiptId": "4c9978b8-8552-485a-964b-106310507654",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:24:36.388Z",
+        "tags": [
+          "Hvitevarer"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "502c0e28-5d2c-43ac-8ac8-7094cf9b556b",
+    "orderNo": "4210400",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 9822,
+    "issuedAt": "2022-10-01T00:00:00.000Z",
+    "retailerName": "Bohus",
+    "createdAt": "2024-12-10T15:24:40.858Z",
+    "files": [
+      "Receipts/Bohus__2022-10-01",
+      "IgnoredReceipts/Bohus__2022-10-01"
+    ],
+    "digitalTwins": [
+      {
+        "id": "a813e0a3-f81c-45a6-a1f9-b2ae28bc5ec9",
+        "displayName": "Mistral Hylle",
+        "productDetails": {
+          "brandName": "Mistral",
+          "name": "Hylle",
+          "color": "snøhvit",
+          "gender": null,
+          "size": "32"
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 1221,
+        "quantity": 3,
+        "receiptId": "502c0e28-5d2c-43ac-8ac8-7094cf9b556b",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:25:03.521Z",
+        "tags": [
+          "Møbler - Stue"
+        ],
+        "images": []
+      },
+      {
+        "id": "5314c798-bd30-4810-8eba-10c9d33a7315",
+        "displayName": "Mistral skap",
+        "productDetails": {
+          "brandName": "Mistral",
+          "name": "skap",
+          "color": "snøhvit",
+          "gender": null,
+          "size": "81"
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 5865,
+        "quantity": 1,
+        "receiptId": "502c0e28-5d2c-43ac-8ac8-7094cf9b556b",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:25:03.521Z",
+        "tags": [
+          "Møbler - Stue"
+        ],
+        "images": []
+      },
+      {
+        "id": "51b1d030-162a-405f-a2bd-a6452b17eb93",
+        "displayName": "Mistral Skuff, 1 stk",
+        "productDetails": {
+          "brandName": "Mistral",
+          "name": "Skuff, 1 stk",
+          "color": "snøhvit",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 2736,
+        "quantity": 3,
+        "receiptId": "502c0e28-5d2c-43ac-8ac8-7094cf9b556b",
+        "userNote": null,
+        "createdAt": "2024-12-10T15:25:03.521Z",
+        "tags": [
+          "Møbler - Stue"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "efcb2a0d-79ca-473e-af0c-5d21959acda4",
+    "orderNo": "2103681939",
+    "receiptNo": "2103681939",
+    "currency": "NOK",
+    "price": 28647,
+    "issuedAt": "2022-09-27T00:00:00.000Z",
+    "retailerName": "Elkjøp",
+    "createdAt": "2024-02-12T15:18:54.204Z",
+    "files": [
+      "IgnoredReceipts/Elkjp__2022-09-27",
+      "Receipts/Elkjp__2022-09-27"
+    ],
+    "digitalTwins": [
+      {
+        "id": "c3c2142b-e1b3-44c6-bb94-d81e52456d2d",
+        "displayName": "Siemens oppvaskmaskin SN65ZX00AE helintegrert",
+        "productDetails": {
+          "brandName": "Siemens",
+          "name": "oppvaskmaskin SN65ZX00AE helintegrert",
+          "color": "Ikke opplyst",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 9596,
+        "quantity": 1,
+        "receiptId": "efcb2a0d-79ca-473e-af0c-5d21959acda4",
+        "userNote": null,
+        "createdAt": "2024-09-10T11:01:54.605Z",
+        "tags": [
+          "Hvitevarer"
+        ],
+        "images": []
+      },
+      {
+        "id": "76fb19e5-0fef-46fb-af63-7ac53a8b80b0",
+        "displayName": "Siemens kjøleskap/fryser KI86SAFE0 innebygd",
+        "productDetails": {
+          "brandName": "Siemens",
+          "name": "kjøleskap/fryser KI86SAFE0 innebygd",
+          "color": "Hvit",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 11556,
+        "quantity": 1,
+        "receiptId": "efcb2a0d-79ca-473e-af0c-5d21959acda4",
+        "userNote": null,
+        "createdAt": "2024-09-10T11:01:54.605Z",
+        "tags": [
+          "Hvitevarer"
+        ],
+        "images": []
+      },
+      {
+        "id": "656f162d-0ff8-4ecd-964e-59145e20d66e",
+        "displayName": "Siemens iQ500 stekeovn HB538ABW6S",
+        "productDetails": {
+          "brandName": "Siemens",
+          "name": "iQ500 stekeovn HB538ABW6S",
+          "color": "Hvit",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 6796,
+        "quantity": 1,
+        "receiptId": "efcb2a0d-79ca-473e-af0c-5d21959acda4",
+        "userNote": null,
+        "createdAt": "2024-09-10T11:01:54.605Z",
+        "tags": [
+          "Hvitevarer"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "ba0417a9-2737-46bc-9ad4-8bc3049a6c24",
+    "orderNo": "2103681939",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 28647,
+    "issuedAt": "2022-09-27T00:00:00.000Z",
+    "retailerName": "Elkjøp",
+    "createdAt": "2023-10-17T14:32:10.481Z",
+    "files": [
+      "Receipts/Elkjp__2022-09-27__1"
+    ],
+    "digitalTwins": [
+      {
+        "id": "c8b414c5-78a1-4e43-adbf-f1c5f03d8bc8",
+        "displayName": "Nordic Quality avløpsslange ( 1,4-4 m ) 252003",
+        "productDetails": {
+          "brandName": "",
+          "name": "Nordic Quality avløpsslange ( 1,4-4 m ) 252003",
+          "color": "",
+          "gender": "",
+          "size": ""
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": 209,
+        "quantity": 1,
+        "receiptId": "ba0417a9-2737-46bc-9ad4-8bc3049a6c24",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:41:17.061Z",
+        "tags": [
+          "Hvitevarer"
+        ],
+        "images": []
+      },
+      {
+        "id": "b97732e9-d5ff-42fd-8557-9c4956a5d2fb",
+        "displayName": "Siemens kjøleskap/fryser KI86SAFE0 innebygd",
+        "productDetails": {
+          "brandName": "Siemens",
+          "name": "kjøleskap/fryser KI86SAFE0 innebygd",
+          "color": "Hvit",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": null,
+        "quantity": 1,
+        "receiptId": "ba0417a9-2737-46bc-9ad4-8bc3049a6c24",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:41:17.061Z",
+        "tags": [
+          "Hvitevarer"
+        ],
+        "images": []
+      },
+      {
+        "id": "a2634eee-3c6d-471a-bb20-c2b065d3dc0f",
+        "displayName": "Siemens iQ500 stekeovn HB538ABW6S",
+        "productDetails": {
+          "brandName": null,
+          "name": "Siemens iQ500 stekeovn HB538ABW6S",
+          "color": "",
+          "gender": null,
+          "size": ""
+        },
+        "archiveStatus": "OTHER",
+        "isInTrash": false,
+        "currency": null,
+        "price": 0,
+        "quantity": 1,
+        "receiptId": "ba0417a9-2737-46bc-9ad4-8bc3049a6c24",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:41:17.061Z",
+        "tags": null,
+        "images": []
+      },
+      {
+        "id": "39ad951f-8ef3-44bd-9a98-dd666bba198c",
+        "displayName": "iPhone SE smarttelefon 128GB ( hvit )",
+        "productDetails": {
+          "brandName": null,
+          "name": "iPhone SE smarttelefon 128GB ( hvit )",
+          "color": "",
+          "gender": null,
+          "size": ""
+        },
+        "archiveStatus": "OTHER",
+        "isInTrash": false,
+        "currency": null,
+        "price": 0,
+        "quantity": 1,
+        "receiptId": "ba0417a9-2737-46bc-9ad4-8bc3049a6c24",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:41:17.061Z",
+        "tags": null,
+        "images": []
+      },
+      {
+        "id": "391b3869-f31e-4d35-bd88-bb15231f338c",
+        "displayName": "Siemens oppvaskmaskin SN65ZX00AE helintegrert",
+        "productDetails": {
+          "brandName": "Siemens",
+          "name": "oppvaskmaskin SN65ZX00AE helintegrert",
+          "color": "Ikke opplyst",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": null,
+        "quantity": 1,
+        "receiptId": "ba0417a9-2737-46bc-9ad4-8bc3049a6c24",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:41:17.061Z",
+        "tags": [
+          "Hvitevarer"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "b0c263f1-59c0-403b-9ba8-c618d4e88d01",
+    "orderNo": "2243421600",
+    "receiptNo": null,
+    "currency": "NOK",
+    "price": 5889,
+    "issuedAt": "2022-01-27T00:00:00.000Z",
+    "retailerName": "Elkjøp",
+    "createdAt": "2023-10-17T14:33:06.324Z",
+    "files": [
+      "Receipts/Elkjp__2022-01-27"
+    ],
+    "digitalTwins": [
+      {
+        "id": "8492ebe1-2a0b-4f7f-bd85-fe212ce5152a",
+        "displayName": "Telenor Original 4 GB",
+        "productDetails": {
+          "brandName": "",
+          "name": "Telenor Original 4 GB",
+          "color": "",
+          "gender": "",
+          "size": ""
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": null,
+        "quantity": 1,
+        "receiptId": "b0c263f1-59c0-403b-9ba8-c618d4e88d01",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:41:57.806Z",
+        "tags": [
+          "Electronics"
+        ],
+        "images": []
+      },
+      {
+        "id": "50b2da92-3358-4d09-8d7e-a206ed019ede",
+        "displayName": "Puro 0.3 nude deksel iPhone 6/7/8/SE Gen. 2 (sort)",
+        "productDetails": {
+          "brandName": "Puro",
+          "name": "0.3 nude deksel iPhone 6/7/8/SE Gen. 2 (sort)",
+          "color": "Sort",
+          "gender": null,
+          "size": null
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": null,
+        "quantity": 1,
+        "receiptId": "b0c263f1-59c0-403b-9ba8-c618d4e88d01",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:41:57.806Z",
+        "tags": [
+          "Electronics"
+        ],
+        "images": []
+      },
+      {
+        "id": "4ca44555-f618-4266-bfa5-3a254b993928",
+        "displayName": "Apple iPhone SE smarttelefon 128GB (sort)",
+        "productDetails": {
+          "brandName": "Apple",
+          "name": "iPhone SE smarttelefon 128GB (sort)",
+          "color": "Sort",
+          "gender": null,
+          "size": "128 GB"
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": null,
+        "quantity": 1,
+        "receiptId": "b0c263f1-59c0-403b-9ba8-c618d4e88d01",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:41:57.806Z",
+        "tags": [
+          "Electronics"
+        ],
+        "images": []
+      },
+      {
+        "id": "48765592-6096-4203-9d65-cc031a739e3c",
+        "displayName": "New SIM",
+        "productDetails": {
+          "brandName": "",
+          "name": "New SIM",
+          "color": "",
+          "gender": "",
+          "size": ""
+        },
+        "archiveStatus": null,
+        "isInTrash": false,
+        "currency": null,
+        "price": null,
+        "quantity": 1,
+        "receiptId": "b0c263f1-59c0-403b-9ba8-c618d4e88d01",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:41:57.806Z",
+        "tags": [
+          "Electronics"
+        ],
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "c0c0f450-e69a-46e8-b87d-abe1c9ebf0b2",
+    "orderNo": null,
+    "receiptNo": "000592139",
+    "currency": "NOK",
+    "price": null,
+    "retailerName": null,
+    "createdAt": "2023-10-17T14:26:06.588Z",
+    "files": [
+      "Receipts/Unknown_Retailer__Unknown_Date"
+    ],
+    "digitalTwins": [
+      {
+        "id": "da588d78-f53b-4498-aca8-b5236d3f325e",
+        "displayName": "Cura of Sweden CURA PEARL ECO Vektdyne 9 kg",
+        "productDetails": {
+          "brandName": "Cura of Sweden",
+          "name": "CURA PEARL ECO Vektdyne 9 kg",
+          "color": "Hvit",
+          "gender": null,
+          "size": "135x200"
+        },
+        "archiveStatus": "OTHER",
+        "isInTrash": false,
+        "currency": null,
+        "price": 898,
+        "quantity": 1,
+        "receiptId": "c0c0f450-e69a-46e8-b87d-abe1c9ebf0b2",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:29:34.406Z",
+        "tags": null,
+        "images": []
+      },
+      {
+        "id": "0b09e1bb-a94d-497d-be74-ef1d447b4189",
+        "displayName": "Cura of Sweden CURA PEARL ECO Vektdyne 11 kg",
+        "productDetails": {
+          "brandName": "Cura of Sweden",
+          "name": "CURA PEARL ECO Vektdyne 11 kg",
+          "color": "Hvit",
+          "gender": null,
+          "size": "135x200"
+        },
+        "archiveStatus": "OTHER",
+        "isInTrash": false,
+        "currency": null,
+        "price": 1796,
+        "quantity": 1,
+        "receiptId": "c0c0f450-e69a-46e8-b87d-abe1c9ebf0b2",
+        "userNote": null,
+        "createdAt": "2023-10-17T14:29:34.406Z",
+        "tags": null,
+        "images": []
+      }
+    ]
+  }
+]

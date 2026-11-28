@@ -1,0 +1,4260 @@
+[
+  {
+    "id": "e4ddfcfb-83dd-41eb-b639-06384ccae9af",
+    "displayName": "Kenwood Chef XL kjøkkenmaskin KVL4100W (hvit)",
+    "productDetails": {
+      "brandName": "Kenwood",
+      "name": "Chef XL kjøkkenmaskin KVL4100W (hvit)",
+      "color": "Hvit",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 3290,
+    "quantity": 1,
+    "receiptId": "2bc2529c-9911-4625-9dfb-5e927449afb0",
+    "userNote": null,
+    "createdAt": "2025-03-25T11:02:41.880Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": []
+  },
+  {
+    "id": "e4ffa57c-3472-4fa0-b6a5-a2f0f1241010",
+    "displayName": "MILL Smart Wi-Fi Plug termostat til varmeovn",
+    "productDetails": {
+      "brandName": "MILL",
+      "name": "Smart Wi-Fi Plug termostat til varmeovn",
+      "color": null,
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 798,
+    "quantity": 2,
+    "receiptId": "e3ddfd1d-406c-448f-807b-eb8bf3dfefb9",
+    "userNote": null,
+    "createdAt": "2025-01-14T15:37:16.015Z",
+    "tags": null,
+    "images": [
+      "UploadedTwinImages/MILL_Smart_WiFi_Plug_termostat_til_varmeovn"
+    ]
+  },
+  {
+    "id": "070e1555-1c48-472a-9b9e-f0b3a96b29bd",
+    "displayName": "Philips Hue White Smart LED-pære GU10 400 lm 2-pk.",
+    "productDetails": {
+      "brandName": "Philips Hue",
+      "name": "White Smart LED-pære GU10 400 lm 2-pk.",
+      "color": null,
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 670,
+    "quantity": 2,
+    "receiptId": "3ac18b40-53f7-44ba-9bef-496e0a98ce20",
+    "userNote": null,
+    "createdAt": "2025-01-14T15:38:57.552Z",
+    "tags": null,
+    "images": [
+      "UploadedTwinImages/Philips_Hue_White_Smart_LEDpre_GU10_400_lm_2pk"
+    ]
+  },
+  {
+    "id": "f5bb8be7-1efb-49fe-bc4d-e067ab7de19a",
+    "displayName": "Royal Copenhagen Figurine Isbjørn, gående 14 cm",
+    "productDetails": {
+      "brandName": "Royal Copenhagen",
+      "name": "Figurine Isbjørn, gående 14 cm",
+      "color": null,
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 1946,
+    "quantity": 1,
+    "receiptId": "1e332416-68a7-4392-98f0-ec5dda37f114",
+    "userNote": null,
+    "createdAt": "2025-01-07T15:32:43.018Z",
+    "tags": null,
+    "images": [
+      "UploadedTwinImages/Royal_Copenhagen_Figurine_Isbjrn_gende_14_cm"
+    ]
+  },
+  {
+    "id": "7bcf3a27-8178-41d0-90f0-f12c4f3a0702",
+    "displayName": "Riedel Riedel Veloce Pinot Noir-Nebbiolo vinglass 2-pakning, 76,8 cl",
+    "productDetails": {
+      "brandName": "Riedel",
+      "name": "Riedel Veloce Pinot Noir-Nebbiolo vinglass 2-pakning, 76,8 cl",
+      "color": null,
+      "gender": null,
+      "size": "76,8 cl"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 1164,
+    "quantity": 2,
+    "receiptId": "953ac673-58cd-430b-ad08-62190272cf33",
+    "userNote": null,
+    "createdAt": "2025-01-07T15:32:38.182Z",
+    "tags": null,
+    "images": [
+      "UploadedTwinImages/Riedel_Riedel_Veloce_Pinot_NoirNebbiolo_vinglass_2pakning_768_cl"
+    ]
+  },
+  {
+    "id": "5cf3c9a7-8f59-4c04-8905-f20b4168a6d6",
+    "displayName": "MILL WIFI3 ADAPTER OVN",
+    "productDetails": {
+      "brandName": "MILL",
+      "name": "WIFI3 ADAPTER OVN",
+      "color": null,
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": 399,
+    "quantity": 1,
+    "receiptId": "a6731e7c-1f27-4451-97fc-e1363db22f86",
+    "userNote": null,
+    "createdAt": "2025-01-07T15:32:45.859Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "39e7d1e0-65a9-4c76-9d1e-fd28a815522b",
+    "displayName": "Stelton EM77 vannkoker 1,5L stål",
+    "productDetails": {
+      "brandName": "Stelton",
+      "name": "EM77 vannkoker 1,5L stål",
+      "color": "Steel",
+      "gender": null,
+      "size": "1,5 l"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 1274.25,
+    "quantity": 1,
+    "receiptId": "be9e0025-faa6-4d13-bfd7-c7ae585c87cd",
+    "userNote": null,
+    "createdAt": "2025-01-07T15:32:41.658Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "f5ab59d6-02d6-4f8e-bdc9-e54327f86878",
+    "displayName": "Hødnebø Ovalt trebord",
+    "productDetails": {
+      "brandName": "Hødnebø",
+      "name": "Ovalt trebord",
+      "color": "Lys tre",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T14:44:50.932Z",
+    "tags": [
+      "Møbler - Stue",
+      "Møbler - kjeller"
+    ],
+    "images": [
+      "UploadedTwinImages/Hdneb_Ovalt_trebord"
+    ]
+  },
+  {
+    "id": "ca8b95eb-ed89-4548-8aee-b92ac14ff902",
+    "displayName": "Saga mink Royal",
+    "productDetails": {
+      "brandName": "Saga mink",
+      "name": "Royal",
+      "color": "Mørk",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T14:37:33.819Z",
+    "tags": [
+      "Clothing",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Saga_mink_Royal"
+    ]
+  },
+  {
+    "id": "a57f5d15-4646-464b-b000-97de3b915cc3",
+    "displayName": "Antikk Lysestake",
+    "productDetails": {
+      "brandName": "Antikk",
+      "name": "Lysestake",
+      "color": "Sølv",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "Trearmet lysestake og en sølvfat",
+    "createdAt": "2024-12-16T14:33:19.043Z",
+    "tags": [
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/Antikk_Lysestake"
+    ]
+  },
+  {
+    "id": "f89178e3-0395-4a87-8ce3-91e9498f2a79",
+    "displayName": "Saint James tallerken",
+    "productDetails": {
+      "brandName": "Saint James",
+      "name": "tallerken",
+      "color": "Hvit",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "8 tmiddagstallerkener, 8 frokosttallerkener",
+    "createdAt": "2024-12-16T14:30:36.661Z",
+    "tags": [
+      "Servise"
+    ],
+    "images": [
+      "UploadedTwinImages/Saint_James_tallerken"
+    ]
+  },
+  {
+    "id": "83dc0720-5f14-4679-9678-9af8beaea50d",
+    "displayName": "Saint James servise",
+    "productDetails": {
+      "brandName": "Saint James",
+      "name": "servise",
+      "color": "Hvit, gul, blå",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "6 kopper med skål, 8 desserttallerkener, tekanne, sukkerskål",
+    "createdAt": "2024-12-16T14:27:54.208Z",
+    "tags": [
+      "Servise"
+    ],
+    "images": [
+      "UploadedTwinImages/Saint_James_servise"
+    ]
+  },
+  {
+    "id": "879c5227-edea-452c-9f7d-6ea5bc6c0c46",
+    "displayName": "Holmegaard Misty",
+    "productDetails": {
+      "brandName": "Holmegaard",
+      "name": "Misty",
+      "color": "Hvit",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T14:21:42.484Z",
+    "tags": [
+      "Lamper"
+    ],
+    "images": [
+      "UploadedTwinImages/Holmegaard_Misty"
+    ]
+  },
+  {
+    "id": "44770bc7-5458-4846-be22-0a89aa73260b",
+    "displayName": "Rosenthal Classic Rose",
+    "productDetails": {
+      "brandName": "Rosenthal",
+      "name": "Classic Rose",
+      "color": "Hvit",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "8 dekketallerkener",
+    "createdAt": "2024-12-16T14:19:58.834Z",
+    "tags": [
+      "Servise",
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/Rosenthal_Classic_Rose"
+    ]
+  },
+  {
+    "id": "2008f22e-4bcc-473d-8876-9ab3dea6b159",
+    "displayName": "Rosenthal Classic Rose",
+    "productDetails": {
+      "brandName": "Rosenthal",
+      "name": "Classic Rose",
+      "color": "Hvit",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "Tolv tallerkner, seks suppetallerkner med skål",
+    "createdAt": "2024-12-16T14:16:21.310Z",
+    "tags": [
+      "Servise",
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/Rosenthal_Classic_Rose__1"
+    ]
+  },
+  {
+    "id": "ed2fba7e-b372-4851-8256-fd7ea4e30c3a",
+    "displayName": "Rosenthal Classic  Rose",
+    "productDetails": {
+      "brandName": "Rosenthal",
+      "name": "Classic  Rose",
+      "color": "Hvit med blomsterdekor",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "To serveringsfat, to sauseskåler",
+    "createdAt": "2024-12-16T14:13:54.835Z",
+    "tags": [
+      "Servise",
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/Rosenthal_Classic__Rose"
+    ]
+  },
+  {
+    "id": "aad1d8f6-7dc8-437d-9e19-d77b05dd2686",
+    "displayName": "Rosenthal Classic Rose",
+    "productDetails": {
+      "brandName": "Rosenthal",
+      "name": "Classic Rose",
+      "color": "Hvit",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "To fat og lokkefat",
+    "createdAt": "2024-12-16T14:10:53.852Z",
+    "tags": [
+      "Servise",
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Rosenthal_Classic_Rose__2"
+    ]
+  },
+  {
+    "id": "a8bfeab7-1784-4530-9328-73f2ad3852d3",
+    "displayName": "Antikk Stol med stripete mønster",
+    "productDetails": {
+      "brandName": "Antikk",
+      "name": "Stol med stripete mønster",
+      "color": "stripete",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T14:06:46.289Z",
+    "tags": [
+      "Møbler - kjeller",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Antikk_Stol_med_stripete_mnster"
+    ]
+  },
+  {
+    "id": "0d8b5dce-b368-4134-9ab0-f7a1c3e76013",
+    "displayName": "Aksel Stol",
+    "productDetails": {
+      "brandName": "Aksel",
+      "name": "Stol",
+      "color": "Grå",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 4,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T14:03:32.524Z",
+    "tags": [
+      "Møbler - kjeller",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Aksel_Stol"
+    ]
+  },
+  {
+    "id": "a7a37b00-6f4c-492d-ac95-2737d3798c6e",
+    "displayName": "Flos Ariette",
+    "productDetails": {
+      "brandName": "Flos",
+      "name": "Ariette",
+      "color": "Hvit",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T13:50:39.384Z",
+    "tags": [
+      "Lamper"
+    ],
+    "images": [
+      "UploadedTwinImages/Flos_Ariette"
+    ]
+  },
+  {
+    "id": "48cf1f9a-01d9-4c72-93a7-6730c987b5de",
+    "displayName": "Aplique de Pared Grande Vegglampe",
+    "productDetails": {
+      "brandName": "Aplique de Pared Grande",
+      "name": "Vegglampe",
+      "color": "Sølv",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T13:49:03.655Z",
+    "tags": [
+      "Lamper"
+    ],
+    "images": [
+      "UploadedTwinImages/Aplique_de_Pared_Grande_Vegglampe"
+    ]
+  },
+  {
+    "id": "095912bd-833e-486f-8fb5-dd472f12671c",
+    "displayName": "Hødnbø Sofa - Lyngør",
+    "productDetails": {
+      "brandName": "Hødnbø",
+      "name": "Sofa - Lyngør",
+      "color": "Blå",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T13:45:55.044Z",
+    "tags": [
+      "Møbler - Stue",
+      "Møbler - kjeller"
+    ],
+    "images": [
+      "UploadedTwinImages/Hdnb_Sofa__Lyngr"
+    ]
+  },
+  {
+    "id": "a83ecf62-8775-42ef-a3fb-cfe1a7510487",
+    "displayName": "Barigo Schiffsinstrumente",
+    "productDetails": {
+      "brandName": "Barigo",
+      "name": "Schiffsinstrumente",
+      "color": "Gull",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T13:45:09.549Z",
+    "tags": [
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/Barigo_Schiffsinstrumente"
+    ]
+  },
+  {
+    "id": "3735227b-40f3-4142-88ea-825caf40985a",
+    "displayName": "Antikt Speil",
+    "productDetails": {
+      "brandName": "Antikt",
+      "name": "Speil",
+      "color": "Gull",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T13:44:49.241Z",
+    "tags": [
+      "Møbler - kjeller",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Antikt_Speil"
+    ]
+  },
+  {
+    "id": "91923d99-753d-429c-9283-3bff4c7977b4",
+    "displayName": "Kommode",
+    "productDetails": {
+      "brandName": "",
+      "name": "Kommode",
+      "color": "Lys tre",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T13:43:30.192Z",
+    "tags": [
+      "Møbler - Stue",
+      "Møbler - kjeller"
+    ],
+    "images": [
+      "UploadedTwinImages/Kommode"
+    ]
+  },
+  {
+    "id": "924c1c11-7ebd-4bd2-93f5-7ef388a4d985",
+    "displayName": "Dekorativt sølvskål",
+    "productDetails": {
+      "brandName": "",
+      "name": "Dekorativt sølvskål",
+      "color": "Sølv",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T13:13:35.363Z",
+    "tags": [
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/Dekorativt_slvskl"
+    ]
+  },
+  {
+    "id": "5216e00a-ba7a-4af4-98f0-08185bb01cd4",
+    "displayName": "Sølvbestikk og dekorative gjenstander",
+    "productDetails": {
+      "brandName": "",
+      "name": "Sølvbestikk og dekorative gjenstander",
+      "color": "Sølv",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 5,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T13:12:50.748Z",
+    "tags": [
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/Slvbestikk_og_dekorative_gjenstander"
+    ]
+  },
+  {
+    "id": "30768d52-e88a-4223-abf8-958a45898d8c",
+    "displayName": "Royal Copenhagen Flora Danica",
+    "productDetails": {
+      "brandName": "Royal Copenhagen",
+      "name": "Flora Danica",
+      "color": "Hvit med blomsterdekor",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T13:12:17.804Z",
+    "tags": [
+      "Servise"
+    ],
+    "images": [
+      "UploadedTwinImages/Royal_Copenhagen_Flora_Danica"
+    ]
+  },
+  {
+    "id": "d77a5ece-2ee3-4e55-bf52-966fd93c6001",
+    "displayName": "Sølvfat og poytteskjuler Antikk",
+    "productDetails": {
+      "brandName": "Sølvfat og poytteskjuler",
+      "name": "Antikk",
+      "color": "Sølv",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T13:11:46.423Z",
+    "tags": [
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/Slvfat_og_poytteskjuler_Antikk"
+    ]
+  },
+  {
+    "id": "51ff0c0f-6b5d-42c7-bca9-9d748853fafd",
+    "displayName": "To sølvfat Bernadotte",
+    "productDetails": {
+      "brandName": "To sølvfat",
+      "name": "Bernadotte",
+      "color": "Sølv",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-16T13:10:30.008Z",
+    "tags": [
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/To_slvfat_Bernadotte"
+    ]
+  },
+  {
+    "id": "ebcd040e-ded3-41b5-91af-4595fe27c623",
+    "displayName": "Antikk sølvstaker Copenhagen",
+    "productDetails": {
+      "brandName": "Antikk sølvstaker",
+      "name": "Copenhagen",
+      "color": "Sølv",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-13T16:32:33.254Z",
+    "tags": [
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/Antikk_slvstaker_Copenhagen"
+    ]
+  },
+  {
+    "id": "7f2aaea0-ef87-456b-ae5e-e6783c5f927f",
+    "displayName": "Holmegård Provence",
+    "productDetails": {
+      "brandName": "Holmegård",
+      "name": "Provence",
+      "color": "Klar",
+      "gender": "",
+      "size": "Stor"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-13T16:28:24.607Z",
+    "tags": [
+      "Servise",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Holmegrd_Provence"
+    ]
+  },
+  {
+    "id": "e0c8fc94-cbca-4b1b-96be-7d9825c93098",
+    "displayName": "Sølvtøy Bestikk",
+    "productDetails": {
+      "brandName": "Sølvtøy",
+      "name": "Bestikk",
+      "color": "Sølv",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "6xkniv og gaffel, 5x serveringsskjeer, 2x kakespader, 8 mindre gafler/skjeer, tang, 6 x skjeer og gafler, 6xkakeservise, askebeger, kakespade, ",
+    "createdAt": "2024-12-13T16:21:28.783Z",
+    "tags": [
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/Slvty_Bestikk"
+    ]
+  },
+  {
+    "id": "7329fb08-c329-4880-ad2e-3ecf36e8400b",
+    "displayName": "Sølvtøy Bestikksett",
+    "productDetails": {
+      "brandName": "Sølvtøy",
+      "name": "Bestikksett",
+      "color": "Sølv",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "8xdessertskeer, 3x serveringsskjeer, 12xkniver,12xgafler, lite sølvfat",
+    "createdAt": "2024-12-13T16:12:48.412Z",
+    "tags": [
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/Slvty_Bestikksett"
+    ]
+  },
+  {
+    "id": "453178dc-7af5-4833-ba19-b3282b9447f5",
+    "displayName": "Thune Tradition",
+    "productDetails": {
+      "brandName": "Thune",
+      "name": "Tradition",
+      "color": "Sølv",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "7xgaffel og kniv, 12x skjeer, 6xdessertskjeer, 8x dessertgafler, 8x dessertskjeer, 4xskjeer, 3 øser, fiskespade - det meste antikt",
+    "createdAt": "2024-12-13T15:58:45.380Z",
+    "tags": [
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/Thune_Tradition"
+    ]
+  },
+  {
+    "id": "a5a6a9bd-f715-4fb8-8538-d0a8bbd6c2fa",
+    "displayName": "bestikksett",
+    "productDetails": {
+      "brandName": "",
+      "name": "bestikksett",
+      "color": "Sølv",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "Diverse sølv serveringsspaderx3,Georg Jensen serverinsskje (antikk), ostehøvlerx3, kakespade, sauseøse x2, små skjeer x 8, pluss….",
+    "createdAt": "2024-12-13T15:51:37.655Z",
+    "tags": [
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/bestikksett"
+    ]
+  },
+  {
+    "id": "5f95b266-c34d-494a-82a1-253515321510",
+    "displayName": "Royal Copenhagen Jul",
+    "productDetails": {
+      "brandName": "Royal Copenhagen",
+      "name": "Jul",
+      "color": "Hvit med flerfarget dekor",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-12-13T15:40:59.970Z",
+    "tags": [
+      "Servise",
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Royal_Copenhagen_Jul"
+    ]
+  },
+  {
+    "id": "4c58df00-2db0-4262-98c1-b702bef4b8d1",
+    "displayName": "Div. sølvbestikk Bestikk",
+    "productDetails": {
+      "brandName": "Div. sølvbestikk",
+      "name": "Bestikk",
+      "color": "Sølv",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "6xkniv, skje og gaffel og dessertskje, 12x-antikke fiskeskjeer, div skjeer, gafler, smørkniver, 12xdessertskjeer (antikk), 6xskjeer(antikk)",
+    "createdAt": "2024-12-11T12:12:56.087Z",
+    "tags": [
+      "Sølvtøy"
+    ],
+    "images": [
+      "UploadedTwinImages/Div_slvbestikk_Bestikk"
+    ]
+  },
+  {
+    "id": "648a8b5b-9ac5-4b8c-b486-229520da358d",
+    "displayName": "Diverse glass Div",
+    "productDetails": {
+      "brandName": "Diverse glass",
+      "name": "Div",
+      "color": "Klar, grønn",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "4xBagger whiskey og pjolter glass, 6xkrystal vinglass,  6x krystall sherryglass antikk, 7xstetteglass hetvin, 12xsherry krystallglass, 6 krystall drinkeglass, 8xkrystall whiskeyglass, 12xvinglass på stett, 16x vannglass m/mønster",
+    "createdAt": "2024-12-11T11:48:08.127Z",
+    "tags": [
+      "Glass"
+    ],
+    "images": [
+      "UploadedTwinImages/Diverse_glass_Div"
+    ]
+  },
+  {
+    "id": "b3c9e7af-2983-4309-bd35-ece0191d3c5d",
+    "displayName": "Royal Copenhagen Stjerne Riflet Jul",
+    "productDetails": {
+      "brandName": "Royal Copenhagen",
+      "name": "Stjerne Riflet Jul",
+      "color": "Hvit med juledekorasjoner",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "6xkopp med skål, 6xtallerken, tekanne, fløtemugge, sukkerskål, div skåler",
+    "createdAt": "2024-12-11T11:42:04.693Z",
+    "tags": [
+      "Servise"
+    ],
+    "images": [
+      "UploadedTwinImages/Royal_Copenhagen_Stjerne_Riflet_Jul"
+    ]
+  },
+  {
+    "id": "94cce727-8bc5-4c70-b228-cee6ffa4af87",
+    "displayName": "Royal Copenhagen Hvit riflet",
+    "productDetails": {
+      "brandName": "Royal Copenhagen",
+      "name": "Hvit riflet",
+      "color": "Hvit",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "6xmiddagstallerken, 6xkaffekopp med skål, 6xfrokosttallerken, 6xdype tallerken, fat, 4 termokopper",
+    "createdAt": "2024-12-10T16:33:58.257Z",
+    "tags": [
+      "Servise"
+    ],
+    "images": [
+      "UploadedTwinImages/Royal_Copenhagen_Hvit_riflet"
+    ]
+  },
+  {
+    "id": "7187c8d0-d5e3-409c-8a4b-01dc15e54951",
+    "displayName": "Royal Copenhagen Musselmalet Riflet",
+    "productDetails": {
+      "brandName": "Royal Copenhagen",
+      "name": "Musselmalet Riflet",
+      "color": "Hvit og blå",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "Tekanne, stettefat, 6xmokkakoper, 6xtekopper, div fat",
+    "createdAt": "2024-12-10T16:29:31.015Z",
+    "tags": [
+      "Servise"
+    ],
+    "images": [
+      "UploadedTwinImages/Royal_Copenhagen_Musselmalet_Riflet"
+    ]
+  },
+  {
+    "id": "a7bdc040-2d12-4880-ae43-da2a65d30f13",
+    "displayName": "Royal Copenhagen Musselmalet Riflet",
+    "productDetails": {
+      "brandName": "Royal Copenhagen",
+      "name": "Musselmalet Riflet",
+      "color": "Hvit og blå",
+      "gender": "",
+      "size": "Kaffeservise"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "12 kaffekopper, 12 dessertasjetter, 6 asjetter, sukker og fløte med skål, kaffekanne, skåler of fat, små asjetter, sukkerkopp, div småting",
+    "createdAt": "2024-12-10T16:19:18.176Z",
+    "tags": [
+      "Servise"
+    ],
+    "images": [
+      "UploadedTwinImages/Royal_Copenhagen_Musselmalet_Riflet__1"
+    ]
+  },
+  {
+    "id": "b95fb03f-9086-48d5-8dfd-ea5244cd3aa2",
+    "displayName": "Hadeland Glassverk Peer Gynt",
+    "productDetails": {
+      "brandName": "Hadeland Glassverk",
+      "name": "Peer Gynt",
+      "color": "Klar",
+      "gender": "",
+      "size": "12"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": "12xhvitvin,12xrødvin,12xchampange, 12xvannglass, 12x hetvin, 12xsnaps",
+    "createdAt": "2024-12-10T16:12:17.815Z",
+    "tags": [
+      "Glass"
+    ],
+    "images": [
+      "UploadedTwinImages/Hadeland_Glassverk_Peer_Gynt"
+    ]
+  },
+  {
+    "id": "f207ac26-2348-4d41-8b13-e9e0d5e3acb4",
+    "displayName": "Aqara Hub M1S",
+    "productDetails": {
+      "brandName": "Aqara",
+      "name": "Hub M1S",
+      "color": null,
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": "RETURNED",
+    "isInTrash": false,
+    "currency": null,
+    "price": 399,
+    "quantity": 1,
+    "receiptId": "058b29e8-5208-4d7b-a8bd-6ad33812d263",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:47.465Z",
+    "tags": null,
+    "images": [
+      "UploadedTwinImages/Aqara_Hub_M1S"
+    ]
+  },
+  {
+    "id": "10c449e9-b6df-4bd7-b8ac-e3e46f9e7081",
+    "displayName": "G-Max G-Max Ski Rack XL",
+    "productDetails": {
+      "brandName": "G-Max",
+      "name": "G-Max Ski Rack XL",
+      "color": null,
+      "gender": null,
+      "size": "XL"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 499,
+    "quantity": 1,
+    "receiptId": "c8fe0843-d7d8-4774-978e-07dce02e8752",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:56.074Z",
+    "tags": [
+      "Utendørs",
+      "Semelengvegen 23"
+    ],
+    "images": [
+      "UploadedTwinImages/GMax_GMax_Ski_Rack_XL"
+    ]
+  },
+  {
+    "id": "f310e9f7-a7af-44f5-bdf5-322a9b140c7a",
+    "displayName": "Mira 4180 PRIMER 1L",
+    "productDetails": {
+      "brandName": "Mira",
+      "name": "4180 PRIMER 1L",
+      "color": null,
+      "gender": null,
+      "size": "1L"
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": 169,
+    "quantity": 1,
+    "receiptId": "c223be3d-f3ae-494f-8e35-35e7da1ce0c2",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:48.427Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "ad4773c5-c37f-477d-850f-b50899a1d6a9",
+    "displayName": "Mira CLASSIC 121 MØRK GRÅ 5 KG",
+    "productDetails": {
+      "brandName": "Mira",
+      "name": "CLASSIC 121 MØRK GRÅ 5 KG",
+      "color": "MØRK GRÅ",
+      "gender": null,
+      "size": "5 KG"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 129,
+    "quantity": 1,
+    "receiptId": "c223be3d-f3ae-494f-8e35-35e7da1ce0c2",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:48.427Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": []
+  },
+  {
+    "id": "a9003cee-66e5-460d-b15d-75cc57e4fa57",
+    "displayName": "Cifre NEXUS PEARL 60X60",
+    "productDetails": {
+      "brandName": "Cifre",
+      "name": "NEXUS PEARL 60X60",
+      "color": "Grå",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 573.12,
+    "quantity": 2,
+    "receiptId": "c223be3d-f3ae-494f-8e35-35e7da1ce0c2",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:48.427Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": []
+  },
+  {
+    "id": "708baca7-3f61-4e12-b634-732adedca04d",
+    "displayName": "Mira 3130 SUPERFIX 15KG",
+    "productDetails": {
+      "brandName": "Mira",
+      "name": "3130 SUPERFIX 15KG",
+      "color": "Hvit",
+      "gender": null,
+      "size": "15KG"
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": 319,
+    "quantity": 1,
+    "receiptId": "c223be3d-f3ae-494f-8e35-35e7da1ce0c2",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:48.427Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "68b9c23c-ec31-4e1a-9547-fdbe949ea219",
+    "displayName": "Nobrand FUGESNOR 3MM 20M",
+    "productDetails": {
+      "brandName": "Nobrand",
+      "name": "FUGESNOR 3MM 20M",
+      "color": null,
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": 59,
+    "quantity": 1,
+    "receiptId": "c223be3d-f3ae-494f-8e35-35e7da1ce0c2",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:48.427Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "e1e35265-bfe1-4e91-84cc-161d3df801e2",
+    "displayName": "Aeotec Siren 6",
+    "productDetails": {
+      "brandName": "Aeotec",
+      "name": "Siren 6",
+      "color": null,
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": "RETURNED",
+    "isInTrash": false,
+    "currency": null,
+    "price": 739,
+    "quantity": 1,
+    "receiptId": "dd583495-5e0f-4947-b869-9d5ee57fbcff",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:51.731Z",
+    "tags": null,
+    "images": [
+      "UploadedTwinImages/Aeotec_Siren_6"
+    ]
+  },
+  {
+    "id": "dd6c07e4-a57a-4846-906a-32544855b7ad",
+    "displayName": "Google Chromecast med Google TV",
+    "productDetails": {
+      "brandName": "Google",
+      "name": "Chromecast med Google TV",
+      "color": "Snø",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 639,
+    "quantity": 1,
+    "receiptId": "6e90f4c5-2ae5-4c92-bf6b-28c2931419b5",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:34.232Z",
+    "tags": [
+      "Electronics"
+    ],
+    "images": []
+  },
+  {
+    "id": "ff2de0df-93fa-4528-8e93-0756966d6b70",
+    "displayName": "Cura of Sweden CURA PEARL ECO Vektdyne 11 kg",
+    "productDetails": {
+      "brandName": "Cura of Sweden",
+      "name": "CURA PEARL ECO Vektdyne 11 kg",
+      "color": "Hvit",
+      "gender": null,
+      "size": "135x200"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 1795,
+    "quantity": 1,
+    "receiptId": "95f578c1-a29c-4284-925a-7556b281dd14",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:45.981Z",
+    "tags": [
+      "Clothing"
+    ],
+    "images": []
+  },
+  {
+    "id": "b552837d-bdc7-46dd-9c14-567199cd2abd",
+    "displayName": "Cura of Sweden CURA PEARL ECO Vektdyne 7 kg",
+    "productDetails": {
+      "brandName": "Cura of Sweden",
+      "name": "CURA PEARL ECO Vektdyne 7 kg",
+      "color": "Hvit",
+      "gender": null,
+      "size": "135x200"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 3590,
+    "quantity": 2,
+    "receiptId": "95f578c1-a29c-4284-925a-7556b281dd14",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:45.981Z",
+    "tags": [
+      "Clothing"
+    ],
+    "images": []
+  },
+  {
+    "id": "7ef2c77e-8ce7-4d1a-8d05-b8cb6cc72a86",
+    "displayName": "Fibaro Dør og vindussensor 2 Hvit Z-Wave",
+    "productDetails": {
+      "brandName": "Fibaro",
+      "name": "Dør og vindussensor 2 Hvit Z-Wave",
+      "color": "Hvit",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": 1170,
+    "quantity": 3,
+    "receiptId": "f23e7962-35fb-4453-9c86-4106ff2b1b02",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:34.931Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "c7bc8cc9-e3e1-4167-b019-b1c66890b30b",
+    "displayName": "Nordic Quality avløpsslange (1,4-4 m) 252003",
+    "productDetails": {
+      "brandName": "Nordic Quality",
+      "name": "avløpsslange (1,4-4 m) 252003",
+      "color": "Grå",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": 209,
+    "quantity": 1,
+    "receiptId": "4b84677b-701c-4960-85a3-dc633a73c400",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:33.307Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "65d6a041-91d9-4de6-abef-faf1080e9774",
+    "displayName": "IKEA BEJUBLAD Induksjonstopp - IKEA 500 hvit 58 cm",
+    "productDetails": {
+      "brandName": "IKEA",
+      "name": "BEJUBLAD Induksjonstopp - IKEA 500 hvit 58 cm",
+      "color": "IKEA 500 hvit",
+      "gender": null,
+      "size": "58 cm"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 5300,
+    "quantity": 1,
+    "receiptId": "b0a0e13e-dab5-4de2-b937-458b26c02adf",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:39.924Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": []
+  },
+  {
+    "id": "94bb47e5-fa27-4c8a-a636-4f93d44fb2c5",
+    "displayName": "Flos Button Mini Taklampe/Vegglampe Glass - Flos",
+    "productDetails": {
+      "brandName": "Flos",
+      "name": "Button Mini Taklampe/Vegglampe Glass - Flos",
+      "color": null,
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 5688,
+    "quantity": 3,
+    "receiptId": "3575ee53-007a-4eb0-8551-e12387fb7a8b",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:25:03.151Z",
+    "tags": [
+      "Lamper"
+    ],
+    "images": [
+      "UploadedTwinImages/Flos_Button_Mini_TaklampeVegglampe_Glass__Flos"
+    ]
+  },
+  {
+    "id": "8f8af8f0-662b-4521-a77f-9ee0b7ce9c9d",
+    "displayName": "Lindby Pære LED 3W (330lm) G9",
+    "productDetails": {
+      "brandName": "Lindby",
+      "name": "Pære LED 3W (330lm) G9",
+      "color": null,
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 3,
+    "receiptId": "3575ee53-007a-4eb0-8551-e12387fb7a8b",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:25:03.151Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "d88071d5-8edb-459c-8634-d71e036d8a5b",
+    "displayName": "KÄHRS PARKETTGULV EIK VERONA KÄHRS 2-STAV MATTLAKK 15X200X2423MM",
+    "productDetails": {
+      "brandName": "KÄHRS",
+      "name": "PARKETTGULV EIK VERONA KÄHRS 2-STAV MATTLAKK 15X200X2423MM",
+      "color": "EIK",
+      "gender": null,
+      "size": "2-STAV"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 11395.56,
+    "quantity": 4,
+    "receiptId": "af21542e-c0d1-43e3-acee-28e9c281b125",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:57.378Z",
+    "tags": [
+      "Møbler - 2.etasje"
+    ],
+    "images": []
+  },
+  {
+    "id": "d2c9f0a1-8f30-470b-83f1-6ebf69ce3316",
+    "displayName": "MATTLAKK 15X200X2423MM",
+    "productDetails": {
+      "brandName": null,
+      "name": "MATTLAKK 15X200X2423MM",
+      "color": null,
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": "af21542e-c0d1-43e3-acee-28e9c281b125",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:57.378Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "79b7f389-51f8-4f06-beaa-4808b89fb63a",
+    "displayName": "Swix Motion Adventure pant",
+    "productDetails": {
+      "brandName": "Swix",
+      "name": "Motion Adventure pant",
+      "color": "75100/Dark navy",
+      "gender": "male",
+      "size": "XXL"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 500,
+    "quantity": 1,
+    "receiptId": "b7fa7c80-d482-4d37-96f2-e173d5ceb44c",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:48.089Z",
+    "tags": [
+      "Leisure"
+    ],
+    "images": []
+  },
+  {
+    "id": "d7dd278c-5dba-44b8-8be6-cbb960f1c96a",
+    "displayName": "Siemens oppvaskmaskin SN65ZX00AE helintegrert",
+    "productDetails": {
+      "brandName": "Siemens",
+      "name": "oppvaskmaskin SN65ZX00AE helintegrert",
+      "color": "Ikke opplyst",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 9596,
+    "quantity": 1,
+    "receiptId": "4c9978b8-8552-485a-964b-106310507654",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:36.388Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": []
+  },
+  {
+    "id": "589f41de-55e3-450c-9767-7d66397c55d8",
+    "displayName": "Siemens kjøleskap/fryser KI86SAFE0 innebygd",
+    "productDetails": {
+      "brandName": "Siemens",
+      "name": "kjøleskap/fryser KI86SAFE0 innebygd",
+      "color": "Hvit",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 11556,
+    "quantity": 1,
+    "receiptId": "4c9978b8-8552-485a-964b-106310507654",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:36.388Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": []
+  },
+  {
+    "id": "12da0f4a-5992-4d9a-a392-c0e9265643f9",
+    "displayName": "Siemens iQ500 stekeovn HB538ABW6S",
+    "productDetails": {
+      "brandName": "Siemens",
+      "name": "iQ500 stekeovn HB538ABW6S",
+      "color": "Hvit",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 6796,
+    "quantity": 1,
+    "receiptId": "4c9978b8-8552-485a-964b-106310507654",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:24:36.388Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": []
+  },
+  {
+    "id": "a813e0a3-f81c-45a6-a1f9-b2ae28bc5ec9",
+    "displayName": "Mistral Hylle",
+    "productDetails": {
+      "brandName": "Mistral",
+      "name": "Hylle",
+      "color": "snøhvit",
+      "gender": null,
+      "size": "32"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 1221,
+    "quantity": 3,
+    "receiptId": "502c0e28-5d2c-43ac-8ac8-7094cf9b556b",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:25:03.521Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": []
+  },
+  {
+    "id": "5314c798-bd30-4810-8eba-10c9d33a7315",
+    "displayName": "Mistral skap",
+    "productDetails": {
+      "brandName": "Mistral",
+      "name": "skap",
+      "color": "snøhvit",
+      "gender": null,
+      "size": "81"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 5865,
+    "quantity": 1,
+    "receiptId": "502c0e28-5d2c-43ac-8ac8-7094cf9b556b",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:25:03.521Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": []
+  },
+  {
+    "id": "51b1d030-162a-405f-a2bd-a6452b17eb93",
+    "displayName": "Mistral Skuff, 1 stk",
+    "productDetails": {
+      "brandName": "Mistral",
+      "name": "Skuff, 1 stk",
+      "color": "snøhvit",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 2736,
+    "quantity": 3,
+    "receiptId": "502c0e28-5d2c-43ac-8ac8-7094cf9b556b",
+    "userNote": null,
+    "createdAt": "2024-12-10T15:25:03.521Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": []
+  },
+  {
+    "id": "02794bf0-1ab5-4964-8e41-a73c7f48c112",
+    "displayName": "RYOBI R18GN18-0 dykkertpistol 18 V One+",
+    "productDetails": {
+      "brandName": "RYOBI",
+      "name": "R18GN18-0 dykkertpistol 18 V One+",
+      "color": null,
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": 2999,
+    "quantity": 2,
+    "receiptId": "58018b4a-088b-42e3-8b39-49b10df61d80",
+    "userNote": null,
+    "createdAt": "2024-11-04T11:10:20.109Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "8031fae8-7e9c-484c-99ce-93d84ba28700",
+    "displayName": "Husqvarna - elektrisk Husky",
+    "productDetails": {
+      "brandName": "Husqvarna - elektrisk",
+      "name": "Husky",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-11-01T15:45:27.833Z",
+    "tags": null,
+    "images": [
+      "UploadedTwinImages/Husqvarna__elektrisk_Husky"
+    ]
+  },
+  {
+    "id": "4c5c3606-0345-437a-8a92-933be5d11746",
+    "displayName": "Husqvarna  Husky ",
+    "productDetails": {
+      "brandName": "Husqvarna ",
+      "name": "Husky ",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-11-01T15:44:26.852Z",
+    "tags": null,
+    "images": [
+      "UploadedTwinImages/Husqvarna__Husky_"
+    ]
+  },
+  {
+    "id": "0c8c827c-d7a7-436a-90d3-9b786d384391",
+    "displayName": "Google Chromecast med Google TV",
+    "productDetails": {
+      "brandName": "Google",
+      "name": "Chromecast med Google TV",
+      "color": "Snø",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 639,
+    "quantity": 1,
+    "receiptId": "0a227013-e030-44d2-bb4d-3a229deb8683",
+    "userNote": null,
+    "createdAt": "2024-09-10T11:01:40.352Z",
+    "tags": [
+      "Electronics"
+    ],
+    "images": []
+  },
+  {
+    "id": "c3c2142b-e1b3-44c6-bb94-d81e52456d2d",
+    "displayName": "Siemens oppvaskmaskin SN65ZX00AE helintegrert",
+    "productDetails": {
+      "brandName": "Siemens",
+      "name": "oppvaskmaskin SN65ZX00AE helintegrert",
+      "color": "Ikke opplyst",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 9596,
+    "quantity": 1,
+    "receiptId": "efcb2a0d-79ca-473e-af0c-5d21959acda4",
+    "userNote": null,
+    "createdAt": "2024-09-10T11:01:54.605Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": []
+  },
+  {
+    "id": "76fb19e5-0fef-46fb-af63-7ac53a8b80b0",
+    "displayName": "Siemens kjøleskap/fryser KI86SAFE0 innebygd",
+    "productDetails": {
+      "brandName": "Siemens",
+      "name": "kjøleskap/fryser KI86SAFE0 innebygd",
+      "color": "Hvit",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 11556,
+    "quantity": 1,
+    "receiptId": "efcb2a0d-79ca-473e-af0c-5d21959acda4",
+    "userNote": null,
+    "createdAt": "2024-09-10T11:01:54.605Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": []
+  },
+  {
+    "id": "656f162d-0ff8-4ecd-964e-59145e20d66e",
+    "displayName": "Siemens iQ500 stekeovn HB538ABW6S",
+    "productDetails": {
+      "brandName": "Siemens",
+      "name": "iQ500 stekeovn HB538ABW6S",
+      "color": "Hvit",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 6796,
+    "quantity": 1,
+    "receiptId": "efcb2a0d-79ca-473e-af0c-5d21959acda4",
+    "userNote": null,
+    "createdAt": "2024-09-10T11:01:54.605Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": []
+  },
+  {
+    "id": "7db66b30-f256-4240-8de5-8283918103aa",
+    "displayName": "Skagerakk Spisebord sett",
+    "productDetails": {
+      "brandName": "Skagerakk",
+      "name": "Spisebord sett",
+      "color": "Hvit",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-07-17T12:03:04.662Z",
+    "tags": [
+      "Utendørs"
+    ],
+    "images": [
+      "UploadedTwinImages/Skagerakk_Spisebord_sett"
+    ]
+  },
+  {
+    "id": "dae0f8e4-f86d-4e5f-a939-dd18c2aeca22",
+    "displayName": "?? Lite kafesett - tre",
+    "productDetails": {
+      "brandName": "??",
+      "name": "Lite kafesett - tre",
+      "color": "Hvitmalt",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-07-17T12:01:30.523Z",
+    "tags": [
+      "Utendørs"
+    ],
+    "images": [
+      "UploadedTwinImages/_Lite_kafesett__tre"
+    ]
+  },
+  {
+    "id": "825e8b53-73ab-409a-a22f-1412fddace33",
+    "displayName": "?? Lite bord plastrotting",
+    "productDetails": {
+      "brandName": "??",
+      "name": "Lite bord plastrotting",
+      "color": "Hvit ",
+      "gender": "",
+      "size": "Diameter 60 cm"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-07-17T11:59:17.851Z",
+    "tags": [
+      "Utendørs"
+    ],
+    "images": [
+      "UploadedTwinImages/_Lite_bord_plastrotting"
+    ]
+  },
+  {
+    "id": "3a7ba95a-a6d6-43f8-9e78-ff839eb2f447",
+    "displayName": "Thor Rotting spisebord-sett",
+    "productDetails": {
+      "brandName": "Thor",
+      "name": "Rotting spisebord-sett",
+      "color": "Hvit",
+      "gender": "",
+      "size": "Bord 140, fire stoler"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-07-17T11:57:37.299Z",
+    "tags": [
+      "Utendørs"
+    ],
+    "images": [
+      "UploadedTwinImages/Thor_Rotting_spisebordsett"
+    ]
+  },
+  {
+    "id": "756fcde5-7930-49db-ae4a-d8a9f5c14426",
+    "displayName": "?? Recliner set",
+    "productDetails": {
+      "brandName": "??",
+      "name": "Recliner set",
+      "color": "Grå",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-07-17T11:55:16.477Z",
+    "tags": [
+      "Utendørs"
+    ],
+    "images": [
+      "UploadedTwinImages/_Recliner_set"
+    ]
+  },
+  {
+    "id": "6036dcc9-5ceb-4296-8a56-b88289378540",
+    "displayName": "Thor Thor Spisebord 140 cm Rundt Utemøbel",
+    "productDetails": {
+      "brandName": "Thor",
+      "name": "Thor Spisebord 140 cm Rundt Utemøbel",
+      "color": "Hvit",
+      "gender": null,
+      "size": "140"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 3999,
+    "quantity": 1,
+    "receiptId": "00b32430-ec73-43c3-a798-2d50b830b106",
+    "userNote": null,
+    "createdAt": "2024-07-17T09:22:42.811Z",
+    "tags": [
+      "Utendørs"
+    ],
+    "images": []
+  },
+  {
+    "id": "f1612e1c-f85f-4248-93a2-595269fc34e3",
+    "displayName": "Speil ??",
+    "productDetails": {
+      "brandName": "Speil",
+      "name": "??",
+      "color": "Hvit",
+      "gender": "",
+      "size": "80x160"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T16:00:08.262Z",
+    "tags": [
+      "Møbler - 2.etasje"
+    ],
+    "images": [
+      "UploadedTwinImages/Speil_"
+    ]
+  },
+  {
+    "id": "1f17187d-aab6-4dfe-b0f5-b1117608f546",
+    "displayName": "Tonning Kommode med 8 skuffer",
+    "productDetails": {
+      "brandName": "Tonning",
+      "name": "Kommode med 8 skuffer",
+      "color": "Grå",
+      "gender": "",
+      "size": "140 x 100"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T15:52:37.496Z",
+    "tags": [
+      "Møbler - 2.etasje"
+    ],
+    "images": [
+      "UploadedTwinImages/Tonning_Kommode_med_8_skuffer"
+    ]
+  },
+  {
+    "id": "8b0eab56-4ab3-4d22-877c-ebcd99cecf12",
+    "displayName": "Montana Nattbord",
+    "productDetails": {
+      "brandName": "Montana",
+      "name": "Nattbord",
+      "color": "Hvit",
+      "gender": "",
+      "size": "40x30"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T15:50:25.673Z",
+    "tags": [
+      "Møbler - 2.etasje"
+    ],
+    "images": [
+      "UploadedTwinImages/Montana_Nattbord"
+    ]
+  },
+  {
+    "id": "cbd9adf1-4b2c-40de-a6a1-d58eba1db2a4",
+    "displayName": "Trykk - kvinne B Holene",
+    "productDetails": {
+      "brandName": "Trykk - kvinne",
+      "name": "B Holene",
+      "color": "",
+      "gender": "",
+      "size": "30x45"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T15:44:54.741Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Trykk__kvinne_B_Holene"
+    ]
+  },
+  {
+    "id": "61eb5be1-fe45-43f7-bcb8-e5d9e9d1be93",
+    "displayName": "Flos Button HL Tak/Vegglampe, Hvit",
+    "productDetails": {
+      "brandName": "Flos",
+      "name": "Button HL Tak/Vegglampe, Hvit",
+      "color": "Hvit",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 3,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T15:41:18.928Z",
+    "tags": [
+      "Lamper"
+    ],
+    "images": []
+  },
+  {
+    "id": "0ccfcb94-1077-436c-b36c-45a7b79f8d0e",
+    "displayName": "Northern Snowball ",
+    "productDetails": {
+      "brandName": "Northern",
+      "name": "Snowball ",
+      "color": "Børdtet stål",
+      "gender": "",
+      "size": "Bordlampe"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T15:39:06.291Z",
+    "tags": [
+      "Lamper"
+    ],
+    "images": [
+      "UploadedTwinImages/Northern_Snowball_"
+    ]
+  },
+  {
+    "id": "bc6a159b-dc13-416d-943e-de4f3256a313",
+    "displayName": "Maleri -Foss ??",
+    "productDetails": {
+      "brandName": "Maleri -Foss",
+      "name": "??",
+      "color": "",
+      "gender": "",
+      "size": "40x35"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T15:05:30.177Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri_Foss_"
+    ]
+  },
+  {
+    "id": "a278bf49-79bd-4bda-aa7c-bb19ae5415a7",
+    "displayName": "Trykk - twb Gro Fraas",
+    "productDetails": {
+      "brandName": "Trykk - twb",
+      "name": "Gro Fraas",
+      "color": "",
+      "gender": "",
+      "size": "75x75"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T15:04:23.397Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Trykk__twb_Gro_Fraas"
+    ]
+  },
+  {
+    "id": "9df132bd-e57d-4e50-830a-902669c63156",
+    "displayName": "Trykk - twb Fraas",
+    "productDetails": {
+      "brandName": "Trykk - twb",
+      "name": "Fraas",
+      "color": "",
+      "gender": "",
+      "size": "75x75"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T15:03:03.917Z",
+    "tags": null,
+    "images": [
+      "UploadedTwinImages/Trykk__twb_Fraas"
+    ]
+  },
+  {
+    "id": "1d919e2c-b143-4917-b6b2-7f124385e950",
+    "displayName": "Maleri -Conrad  ??",
+    "productDetails": {
+      "brandName": "Maleri -Conrad ",
+      "name": "??",
+      "color": "",
+      "gender": "",
+      "size": "85x95"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T15:01:38.525Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri_Conrad__"
+    ]
+  },
+  {
+    "id": "65aecde9-eb0b-441b-8ae7-d86ca0bd7592",
+    "displayName": "Trykk - Homerun ??",
+    "productDetails": {
+      "brandName": "Trykk - Homerun",
+      "name": "??",
+      "color": "",
+      "gender": "",
+      "size": "40x60"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:57:52.574Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Trykk__Homerun_"
+    ]
+  },
+  {
+    "id": "b5a351c0-a414-471b-a1e6-adb3286b4f4b",
+    "displayName": "Trykk -Signe i døren Bjertnæs",
+    "productDetails": {
+      "brandName": "Trykk -Signe i døren",
+      "name": "Bjertnæs",
+      "color": "",
+      "gender": "",
+      "size": "50x50"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:56:51.689Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Trykk_Signe_i_dren_Bjertns"
+    ]
+  },
+  {
+    "id": "5e9a829b-e999-4999-bad8-cb80ea397be5",
+    "displayName": "Maleri - Grønt bilde Kjell Varvin",
+    "productDetails": {
+      "brandName": "Maleri - Grønt bilde",
+      "name": "Kjell Varvin",
+      "color": "",
+      "gender": "",
+      "size": "150x160"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:54:42.611Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri__Grnt_bilde_Kjell_Varvin"
+    ]
+  },
+  {
+    "id": "b177a66e-1339-44ec-ac39-e34dcdf610d9",
+    "displayName": "Trykk - Blå dame med fugl Corneille",
+    "productDetails": {
+      "brandName": "Trykk - Blå dame med fugl",
+      "name": "Corneille",
+      "color": "",
+      "gender": "",
+      "size": "90x60"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:53:12.713Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Trykk__Bl_dame_med_fugl_Corneille"
+    ]
+  },
+  {
+    "id": "78294552-f01a-4e02-b36d-6eefa0b577f0",
+    "displayName": "Trykk -Blå dame med fugl Corneille",
+    "productDetails": {
+      "brandName": "Trykk -Blå dame med fugl",
+      "name": "Corneille",
+      "color": "",
+      "gender": "",
+      "size": "90x60"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:52:11.447Z",
+    "tags": null,
+    "images": [
+      "UploadedTwinImages/Trykk_Bl_dame_med_fugl_Corneille"
+    ]
+  },
+  {
+    "id": "fba0033c-1d09-478c-b06e-fac46389352a",
+    "displayName": "Trykk - Akvariet Ferdinand Finne",
+    "productDetails": {
+      "brandName": "Trykk - Akvariet",
+      "name": "Ferdinand Finne",
+      "color": "",
+      "gender": "",
+      "size": "30x30"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:50:49.291Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Trykk__Akvariet_Ferdinand_Finne"
+    ]
+  },
+  {
+    "id": "c1a4ec50-475a-408d-8a95-34832997907b",
+    "displayName": "Trykk -  Seilbrett på fjorden Pål Gunnes",
+    "productDetails": {
+      "brandName": "Trykk -  Seilbrett på fjorden",
+      "name": "Pål Gunnes",
+      "color": "",
+      "gender": "",
+      "size": "15x10"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:48:48.364Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Trykk___Seilbrett_p_fjorden_Pl_Gunnes"
+    ]
+  },
+  {
+    "id": "ea02aaf3-9fa1-4497-94d7-280d722e8baa",
+    "displayName": "Trykk - Kvinne med blomst Ørnulf Bast",
+    "productDetails": {
+      "brandName": "Trykk - Kvinne med blomst",
+      "name": "Ørnulf Bast",
+      "color": "",
+      "gender": "",
+      "size": "75x75"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:46:06.099Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Trykk__Kvinne_med_blomst_rnulf_Bast"
+    ]
+  },
+  {
+    "id": "6369ec9d-8e5f-4b49-8fa0-95bf47f6306c",
+    "displayName": "Maleri - Blomster ved vinduet  ??",
+    "productDetails": {
+      "brandName": "Maleri - Blomster ved vinduet ",
+      "name": "??",
+      "color": "",
+      "gender": "",
+      "size": "45x40"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:44:54.811Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri__Blomster_ved_vinduet__"
+    ]
+  },
+  {
+    "id": "beef2475-9dc5-4690-9a61-9afb5f0df556",
+    "displayName": "Maleri - Pike i døren Valborg Olsen",
+    "productDetails": {
+      "brandName": "Maleri - Pike i døren",
+      "name": "Valborg Olsen",
+      "color": "",
+      "gender": "",
+      "size": "40x75"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:43:46.212Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri__Pike_i_dren_Valborg_Olsen"
+    ]
+  },
+  {
+    "id": "5e89a4a6-34fa-48fe-ace0-2a3ed2744f4c",
+    "displayName": "Maleri -Stengjerde og grind ??",
+    "productDetails": {
+      "brandName": "Maleri -Stengjerde og grind",
+      "name": "??",
+      "color": "",
+      "gender": "",
+      "size": "35x30"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:42:34.749Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri_Stengjerde_og_grind_"
+    ]
+  },
+  {
+    "id": "c31a559b-3663-4692-9137-6c2a1ee28187",
+    "displayName": "Maleri - innsjø og elv ??",
+    "productDetails": {
+      "brandName": "Maleri - innsjø og elv",
+      "name": "??",
+      "color": "",
+      "gender": "",
+      "size": "35x30"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:41:34.483Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri__innsj_og_elv_"
+    ]
+  },
+  {
+    "id": "e397f490-f66e-43aa-993f-8ca4ede92f5e",
+    "displayName": "Maleri - Stråtak ??",
+    "productDetails": {
+      "brandName": "Maleri - Stråtak",
+      "name": "??",
+      "color": "",
+      "gender": "",
+      "size": "35x30"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:40:34.377Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri__Strtak_"
+    ]
+  },
+  {
+    "id": "dae4fff5-2d32-4c89-b5ea-37f715b8049c",
+    "displayName": "Maleri - Fra Furund ??",
+    "productDetails": {
+      "brandName": "Maleri - Fra Furund",
+      "name": "??",
+      "color": "",
+      "gender": "",
+      "size": "35x30"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:39:37.277Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri__Fra_Furund_"
+    ]
+  },
+  {
+    "id": "78f1a70c-c15b-4b4e-b0ee-09183bd16075",
+    "displayName": "Maleri - Fjellandskap ??",
+    "productDetails": {
+      "brandName": "Maleri - Fjellandskap",
+      "name": "??",
+      "color": "",
+      "gender": "",
+      "size": "110x100"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:38:17.763Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri__Fjellandskap_"
+    ]
+  },
+  {
+    "id": "789b887d-5676-4fe2-8569-e79dd05b53f9",
+    "displayName": "Maleri - Gule Roser ??",
+    "productDetails": {
+      "brandName": "Maleri - Gule Roser",
+      "name": "??",
+      "color": "",
+      "gender": "",
+      "size": "35x30"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:36:59.285Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri__Gule_Roser_"
+    ]
+  },
+  {
+    "id": "abc346c5-becd-4cf0-9024-67ea680afce5",
+    "displayName": "Maleri Grimelund",
+    "productDetails": {
+      "brandName": "Maleri",
+      "name": "Grimelund",
+      "color": "",
+      "gender": "",
+      "size": "35x30"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:35:52.501Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri_Grimelund"
+    ]
+  },
+  {
+    "id": "b9c9e259-5ba6-4bb0-8a39-8e51c09c6a61",
+    "displayName": "Maleri - gammel kone ??",
+    "productDetails": {
+      "brandName": "Maleri - gammel kone",
+      "name": "??",
+      "color": "",
+      "gender": "",
+      "size": "35x65"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:34:37.949Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri__gammel_kone_"
+    ]
+  },
+  {
+    "id": "07709e07-83df-4cdd-b24f-240f5f67f1e6",
+    "displayName": "Trykk - Gul dame Ørnulf Bast",
+    "productDetails": {
+      "brandName": "Trykk - Gul dame",
+      "name": "Ørnulf Bast",
+      "color": "",
+      "gender": "",
+      "size": "70 x 130"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:33:19.881Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Trykk__Gul_dame_rnulf_Bast"
+    ]
+  },
+  {
+    "id": "9201b0f9-2cda-4a36-81e8-75529a053f2b",
+    "displayName": "Tegninger - fire skutebilder Lauritz Haaland",
+    "productDetails": {
+      "brandName": "Tegninger - fire skutebilder",
+      "name": "Lauritz Haaland",
+      "color": "",
+      "gender": "",
+      "size": "Hver 10x10"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:31:54.130Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Tegninger__fire_skutebilder_Lauritz_Haaland"
+    ]
+  },
+  {
+    "id": "00d1fd91-7b5b-4e4c-870b-297f158eff05",
+    "displayName": "Statue - pike med båt støpt ikke bronse Ørnulf Bast",
+    "productDetails": {
+      "brandName": "Statue - pike med båt støpt ikke bronse",
+      "name": "Ørnulf Bast",
+      "color": "",
+      "gender": "",
+      "size": "45cm"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:28:04.970Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Statue__pike_med_bt_stpt_ikke_bronse_rnulf_Bast"
+    ]
+  },
+  {
+    "id": "8bbd0d40-5bbc-467a-9ad1-cf97757ab190",
+    "displayName": "Trykk  Gordon McFie",
+    "productDetails": {
+      "brandName": "Trykk",
+      "name": " Gordon McFie",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:26:08.195Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Trykk__Gordon_McFie"
+    ]
+  },
+  {
+    "id": "81e80369-b6ec-407c-9036-0bf529ef7f48",
+    "displayName": "Maleri Roser - ",
+    "productDetails": {
+      "brandName": "Maleri",
+      "name": "Roser - ",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T14:24:07.030Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Maleri_Roser__"
+    ]
+  },
+  {
+    "id": "6c4c31a7-b83a-44a8-ac3f-969e2271ff81",
+    "displayName": "Louis Poulsen AJ Eklipta - Arne Jacobsen",
+    "productDetails": {
+      "brandName": "Louis Poulsen",
+      "name": "AJ Eklipta - Arne Jacobsen",
+      "color": "",
+      "gender": "",
+      "size": "Rund"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T13:51:50.178Z",
+    "tags": [
+      "Lamper"
+    ],
+    "images": [
+      "UploadedTwinImages/Louis_Poulsen_AJ_Eklipta__Arne_Jacobsen"
+    ]
+  },
+  {
+    "id": "1411aa85-da10-44a4-8e84-4c483dec5ab1",
+    "displayName": "Francois Ghost  -  Phillipe Sterck Speil",
+    "productDetails": {
+      "brandName": "Francois Ghost  -  Phillipe Sterck",
+      "name": "Speil",
+      "color": "Klar",
+      "gender": "",
+      "size": "120x150"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T13:33:49.149Z",
+    "tags": [
+      "Møbler - gang og kontor"
+    ],
+    "images": [
+      "UploadedTwinImages/Francois_Ghost____Phillipe_Sterck_Speil"
+    ]
+  },
+  {
+    "id": "941f2be5-5c73-43e5-80dc-11eac98f6d19",
+    "displayName": "Montana Speil",
+    "productDetails": {
+      "brandName": "Montana",
+      "name": "Speil",
+      "color": "Coffee",
+      "gender": "",
+      "size": "90x90"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T13:32:50.837Z",
+    "tags": [
+      "Møbler - gang og kontor"
+    ],
+    "images": [
+      "UploadedTwinImages/Montana_Speil"
+    ]
+  },
+  {
+    "id": "563d777b-488a-47f9-95a6-19d793d269b9",
+    "displayName": "Montana Hylle med 4 skuffer og glassplate",
+    "productDetails": {
+      "brandName": "Montana",
+      "name": "Hylle med 4 skuffer og glassplate",
+      "color": "Coffee",
+      "gender": "",
+      "size": "90 x 30"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T13:31:49.560Z",
+    "tags": [
+      "Møbler - gang og kontor"
+    ],
+    "images": [
+      "UploadedTwinImages/Montana_Hylle_med_4_skuffer_og_glassplate"
+    ]
+  },
+  {
+    "id": "913f6ffe-f85c-42f6-b97e-c995b383a16c",
+    "displayName": "Montana Garderobeskap med underskap fire skuffer",
+    "productDetails": {
+      "brandName": "Montana",
+      "name": "Garderobeskap med underskap fire skuffer",
+      "color": "Coffee",
+      "gender": "",
+      "size": "120 x 200"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T13:28:57.159Z",
+    "tags": [
+      "Møbler - gang og kontor"
+    ],
+    "images": [
+      "UploadedTwinImages/Montana_Garderobeskap_med_underskap_fire_skuffer"
+    ]
+  },
+  {
+    "id": "1c553d86-4587-4032-8eba-068a2fe0ffca",
+    "displayName": "Bokskap Antikk",
+    "productDetails": {
+      "brandName": "Bokskap",
+      "name": "Antikk",
+      "color": "Eik",
+      "gender": "",
+      "size": "120 x 200"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T13:27:31.117Z",
+    "tags": [
+      "Møbler - gang og kontor"
+    ],
+    "images": [
+      "UploadedTwinImages/Bokskap_Antikk"
+    ]
+  },
+  {
+    "id": "8b4610c1-174d-4be6-bd7c-4310b294c12b",
+    "displayName": "Phillips Støvsuger - Aqua 8000",
+    "productDetails": {
+      "brandName": "Phillips",
+      "name": "Støvsuger - Aqua 8000",
+      "color": "Blå",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T13:23:41.354Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": [
+      "UploadedTwinImages/Phillips_Stvsuger__Aqua_8000"
+    ]
+  },
+  {
+    "id": "5d281b6f-d21b-475d-8a58-5d2207ec42cf",
+    "displayName": "Stol Antikk",
+    "productDetails": {
+      "brandName": "Stol",
+      "name": "Antikk",
+      "color": "Eik",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 6,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T13:22:32.919Z",
+    "tags": [
+      "Møbler - gang og kontor"
+    ],
+    "images": [
+      "UploadedTwinImages/Stol_Antikk"
+    ]
+  },
+  {
+    "id": "9f08b899-a247-46c9-9d9b-bc5a8b853817",
+    "displayName": "Skatoll Antikk",
+    "productDetails": {
+      "brandName": "Skatoll",
+      "name": "Antikk",
+      "color": "",
+      "gender": "",
+      "size": "80x60"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T13:21:09.982Z",
+    "tags": [
+      "Møbler - gang og kontor"
+    ],
+    "images": [
+      "UploadedTwinImages/Skatoll_Antikk"
+    ]
+  },
+  {
+    "id": "8b2e87e3-dd32-4ba9-8fdf-9b55ed77b8f2",
+    "displayName": "Mistral Vegghylle x 2",
+    "productDetails": {
+      "brandName": "Mistral",
+      "name": "Vegghylle x 2",
+      "color": "Hvit",
+      "gender": "",
+      "size": "70x70"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T13:19:40.623Z",
+    "tags": [
+      "Møbler - gang og kontor"
+    ],
+    "images": [
+      "UploadedTwinImages/Mistral_Vegghylle_x_2"
+    ]
+  },
+  {
+    "id": "1e8c738f-f563-4722-9545-63b4ab8df98e",
+    "displayName": "Mistral Vegghylle x 2",
+    "productDetails": {
+      "brandName": "Mistral",
+      "name": "Vegghylle x 2",
+      "color": "",
+      "gender": "",
+      "size": "70x70"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T13:19:26.429Z",
+    "tags": null,
+    "images": [
+      "UploadedTwinImages/Mistral_Vegghylle_x_2__1"
+    ]
+  },
+  {
+    "id": "6dc3a868-bfce-4f9e-b58a-94a0ddab6ee9",
+    "displayName": "Mistral Hylle",
+    "productDetails": {
+      "brandName": "Mistral",
+      "name": "Hylle",
+      "color": "",
+      "gender": "",
+      "size": "120 "
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T13:17:54.193Z",
+    "tags": [
+      "Møbler - gang og kontor"
+    ],
+    "images": [
+      "UploadedTwinImages/Mistral_Hylle"
+    ]
+  },
+  {
+    "id": "a70dee85-2b87-4f36-8641-b2a88a5cdb15",
+    "displayName": "Puff  Antikk",
+    "productDetails": {
+      "brandName": "Puff ",
+      "name": "Antikk",
+      "color": "",
+      "gender": "",
+      "size": "60x40"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T13:16:38.380Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": [
+      "UploadedTwinImages/Puff__Antikk"
+    ]
+  },
+  {
+    "id": "ab669042-2072-4210-8697-10d43cf5a27e",
+    "displayName": "Teppe Persisk",
+    "productDetails": {
+      "brandName": "Teppe",
+      "name": "Persisk",
+      "color": "",
+      "gender": "",
+      "size": "120 x 60"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T12:08:18.153Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Teppe_Persisk"
+    ]
+  },
+  {
+    "id": "b0fc2c95-64a6-4baa-8652-fcd672db64c9",
+    "displayName": "Teppe Persisk",
+    "productDetails": {
+      "brandName": "Teppe",
+      "name": "Persisk",
+      "color": "",
+      "gender": "",
+      "size": "200 x 100"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T12:06:39.612Z",
+    "tags": [
+      "Kunst og tepper"
+    ],
+    "images": [
+      "UploadedTwinImages/Teppe_Persisk__1"
+    ]
+  },
+  {
+    "id": "d1f065da-340e-4aad-a8c5-b9f78c046f17",
+    "displayName": "Snowball Snowball",
+    "productDetails": {
+      "brandName": "Snowball",
+      "name": "Snowball",
+      "color": "Børstet stål",
+      "gender": "",
+      "size": "Stålampe"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T11:36:34.651Z",
+    "tags": [
+      "Lamper"
+    ],
+    "images": [
+      "UploadedTwinImages/Snowball_Snowball"
+    ]
+  },
+  {
+    "id": "e689408a-e569-40e8-a1e1-cb03d6f1dbbe",
+    "displayName": "Louis Paulsen Enigma",
+    "productDetails": {
+      "brandName": "Louis Paulsen",
+      "name": "Enigma",
+      "color": "",
+      "gender": "",
+      "size": "Medium"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T11:35:11.941Z",
+    "tags": [
+      "Lamper"
+    ],
+    "images": [
+      "UploadedTwinImages/Louis_Paulsen_Enigma"
+    ]
+  },
+  {
+    "id": "e2cb2093-a285-40a9-892a-4018337b095b",
+    "displayName": "Tonning Eidsvold anretningsbord",
+    "productDetails": {
+      "brandName": "Tonning",
+      "name": "Eidsvold anretningsbord",
+      "color": "Eik",
+      "gender": "",
+      "size": "175"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T11:32:32.423Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": [
+      "UploadedTwinImages/Tonning_Eidsvold_anretningsbord"
+    ]
+  },
+  {
+    "id": "ebadffa6-533b-4569-b1ad-4e98255e151c",
+    "displayName": "N O Mõller JML 85 - J.M. Møller design",
+    "productDetails": {
+      "brandName": "N O Mõller",
+      "name": "JML 85 - J.M. Møller design",
+      "color": "Eik",
+      "gender": "",
+      "size": "Spisestuestol"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 6,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T11:30:56.968Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": [
+      "UploadedTwinImages/N_O_Mller_JML_85__JM_Mller_design"
+    ]
+  },
+  {
+    "id": "4cad8ce4-a5fd-4884-ae7f-a3a5e41296e6",
+    "displayName": "Eidsvold Hødnebø",
+    "productDetails": {
+      "brandName": "Eidsvold",
+      "name": "Hødnebø",
+      "color": "Eik",
+      "gender": "",
+      "size": "200"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T11:29:28.866Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": [
+      "UploadedTwinImages/Eidsvold_Hdneb"
+    ]
+  },
+  {
+    "id": "d0d10021-0d82-45ce-8683-d1865834154a",
+    "displayName": "Lite bord Antikk",
+    "productDetails": {
+      "brandName": "Lite bord",
+      "name": "Antikk",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T11:28:08.589Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": [
+      "UploadedTwinImages/Lite_bord_Antikk"
+    ]
+  },
+  {
+    "id": "e0ce14b4-6bb8-46ef-85ca-1b81206514d2",
+    "displayName": "Stol Antikk",
+    "productDetails": {
+      "brandName": "Stol",
+      "name": "Antikk",
+      "color": "Sort",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T11:18:14.500Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": [
+      "UploadedTwinImages/Stol_Antikk__1"
+    ]
+  },
+  {
+    "id": "c78348fb-e6f0-4595-9ee5-9adedfe08fe8",
+    "displayName": "Spillebord Antikk",
+    "productDetails": {
+      "brandName": "Spillebord",
+      "name": "Antikk",
+      "color": "",
+      "gender": "",
+      "size": "100cm"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-12T11:16:45.983Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": [
+      "UploadedTwinImages/Spillebord_Antikk"
+    ]
+  },
+  {
+    "id": "f5bc9671-58d3-4223-ba59-d297c38de799",
+    "displayName": "Antikk Krakk",
+    "productDetails": {
+      "brandName": "Antikk",
+      "name": "Krakk",
+      "color": "Turkis",
+      "gender": "",
+      "size": "Liten"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-07T18:05:56.488Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": [
+      "UploadedTwinImages/Antikk_Krakk"
+    ]
+  },
+  {
+    "id": "c1f6dfd9-2e25-4b00-bbee-21c66853fdbf",
+    "displayName": "Hødnebø Kumbel",
+    "productDetails": {
+      "brandName": "Hødnebø",
+      "name": "Kumbel",
+      "color": "Eik",
+      "gender": "",
+      "size": "Stort sofabord"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-07T18:04:38.648Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": [
+      "UploadedTwinImages/Hdneb_Kumbel"
+    ]
+  },
+  {
+    "id": "fc90856c-c189-4f65-bec6-d317e8af762b",
+    "displayName": "Hødnebø Kumble",
+    "productDetails": {
+      "brandName": "Hødnebø",
+      "name": "Kumble",
+      "color": "Eik",
+      "gender": "",
+      "size": "Sidebord stort"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-07T18:03:14.758Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": [
+      "UploadedTwinImages/Hdneb_Kumble"
+    ]
+  },
+  {
+    "id": "1beb93f8-b9aa-4a65-a4ec-3ae8f5227733",
+    "displayName": "Ambassadør Sofa",
+    "productDetails": {
+      "brandName": "Ambassadør",
+      "name": "Sofa",
+      "color": "Beige",
+      "gender": "",
+      "size": "Tre-seter"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-07T18:01:51.471Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": [
+      "UploadedTwinImages/Ambassadr_Sofa"
+    ]
+  },
+  {
+    "id": "3931c5e8-17e6-463e-8f07-9e9383866ecc",
+    "displayName": "Hødnebø Xxx",
+    "productDetails": {
+      "brandName": "Hødnebø",
+      "name": "Xxx",
+      "color": "Beige",
+      "gender": "",
+      "size": "Stol"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-07T17:59:45.168Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": [
+      "UploadedTwinImages/Hdneb_Xxx"
+    ]
+  },
+  {
+    "id": "6ffeee4d-c348-4fc2-8635-419761581df0",
+    "displayName": "Antikk Sofa",
+    "productDetails": {
+      "brandName": "Antikk",
+      "name": "Sofa",
+      "color": "Turkis",
+      "gender": "",
+      "size": "To-seter"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2024-02-07T17:57:37.606Z",
+    "tags": [
+      "Møbler - Stue"
+    ],
+    "images": [
+      "UploadedTwinImages/Antikk_Sofa"
+    ]
+  },
+  {
+    "id": "3b99e860-dd19-4e38-9a00-0fc229147b7a",
+    "displayName": "Hødnebø Kumbel sidebord",
+    "productDetails": {
+      "brandName": "Hødnebø",
+      "name": "Kumbel sidebord",
+      "color": "Eik",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-11-01T14:03:46.400Z",
+    "tags": [
+      "Møbler - Stue",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Hdneb_Kumbel_sidebord"
+    ]
+  },
+  {
+    "id": "0880a467-9fde-4999-98d4-5ca87c6bde32",
+    "displayName": "Louis Poulsen Panthella gulvlampe",
+    "productDetails": {
+      "brandName": "Louis Poulsen",
+      "name": "Panthella gulvlampe",
+      "color": "Hvit",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-11-01T13:56:49.604Z",
+    "tags": [
+      "Lamper",
+      "Møbler - Stue",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Louis_Poulsen_Panthella_gulvlampe"
+    ]
+  },
+  {
+    "id": "9f298b3d-97ae-4256-b11a-58b6a82c9f6c",
+    "displayName": "Hörmann Port",
+    "productDetails": {
+      "brandName": "Hörmann",
+      "name": "Port",
+      "color": "Hvit",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-11-01T13:47:09.577Z",
+    "tags": [
+      "Utendørs"
+    ],
+    "images": [
+      "UploadedTwinImages/Hrmann_Port"
+    ]
+  },
+  {
+    "id": "cd029ad9-54ad-4d05-ae85-90d179d2dbcb",
+    "displayName": "Mill Wifi socket",
+    "productDetails": {
+      "brandName": "Mill",
+      "name": "Wifi socket",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 3,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-11-01T13:43:13.872Z",
+    "tags": [
+      "Electronics"
+    ],
+    "images": [
+      "UploadedTwinImages/Mill_Wifi_socket"
+    ]
+  },
+  {
+    "id": "d1c2cf25-8548-486e-a5f2-c2a48754ad48",
+    "displayName": "Ikea Platetopp",
+    "productDetails": {
+      "brandName": "Ikea",
+      "name": "Platetopp",
+      "color": "Hvit",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-11-01T13:39:38.417Z",
+    "tags": [
+      "Electronics"
+    ],
+    "images": [
+      "UploadedTwinImages/Ikea_Platetopp"
+    ]
+  },
+  {
+    "id": "205f7bbc-9687-48fd-88a8-77daa5ddf103",
+    "displayName": "Bruno Mathsson Pernilla 2 med fotskammel",
+    "productDetails": {
+      "brandName": "Bruno Mathsson",
+      "name": "Pernilla 2 med fotskammel",
+      "color": "Hvit",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-10-31T16:10:55.921Z",
+    "tags": [
+      "Møbler - Stue",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Bruno_Mathsson_Pernilla_2_med_fotskammel"
+    ]
+  },
+  {
+    "id": "aa2823ad-37b9-4c99-bf81-ac96a2a09bcb",
+    "displayName": "Louis Poulsen PH  3 1/2 Gulvmodel",
+    "productDetails": {
+      "brandName": "Louis Poulsen",
+      "name": "PH  3 1/2 Gulvmodel",
+      "color": "Chrome",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-10-31T16:05:11.288Z",
+    "tags": [
+      "Lamper",
+      "Møbler - Stue",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Louis_Poulsen_PH__3_12_Gulvmodel"
+    ]
+  },
+  {
+    "id": "a566ee27-f6d3-46f3-9c25-897f8f92ac56",
+    "displayName": "Louis Poulsen PH 3/2",
+    "productDetails": {
+      "brandName": "Louis Poulsen",
+      "name": "PH 3/2",
+      "color": "Chrome",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-10-31T16:04:02.713Z",
+    "tags": [
+      "Lamper",
+      "Møbler - Stue",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Louis_Poulsen_PH_32"
+    ]
+  },
+  {
+    "id": "e19bc944-c351-4c98-a5ff-eb8fd714a084",
+    "displayName": "Montana Hylle",
+    "productDetails": {
+      "brandName": "Montana",
+      "name": "Hylle",
+      "color": "Mokka",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-10-31T16:02:46.511Z",
+    "tags": [
+      "Møbler - Stue",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Montana_Hylle"
+    ]
+  },
+  {
+    "id": "9ed5eb8f-d393-4e76-8eb2-23eedcdc9671",
+    "displayName": "TCL TV TCL",
+    "productDetails": {
+      "brandName": "TCL TV",
+      "name": "TCL",
+      "color": "",
+      "gender": "",
+      "size": "50”"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-10-31T16:00:28.794Z",
+    "tags": [
+      "Electronics"
+    ],
+    "images": [
+      "UploadedTwinImages/TCL_TV_TCL"
+    ]
+  },
+  {
+    "id": "578d909b-9f4f-49f4-b70c-9924d2bb2771",
+    "displayName": "Bohus Mistral TV hylle",
+    "productDetails": {
+      "brandName": "Bohus",
+      "name": "Mistral TV hylle",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-10-31T15:58:54.488Z",
+    "tags": [
+      "Møbler - Stue",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Bohus_Mistral_TV_hylle"
+    ]
+  },
+  {
+    "id": "fb8f3eef-cbe4-4957-93c7-e3d6a51899e6",
+    "displayName": "Ole Wanscher Colonial Table",
+    "productDetails": {
+      "brandName": "Ole Wanscher",
+      "name": "Colonial Table",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-10-31T15:56:40.504Z",
+    "tags": [
+      "Møbler - Stue",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Ole_Wanscher_Colonial_Table"
+    ]
+  },
+  {
+    "id": "17b3125a-e2bc-4684-b601-8a824ad13e2e",
+    "displayName": "Börge Mogensen Tremmesofa",
+    "productDetails": {
+      "brandName": "Börge Mogensen",
+      "name": "Tremmesofa",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-10-31T15:55:06.294Z",
+    "tags": [
+      "Møbler - Stue",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/Brge_Mogensen_Tremmesofa"
+    ]
+  },
+  {
+    "id": "fa5591ce-59a0-4137-9178-59553acd485d",
+    "displayName": "Concept2 Concept2",
+    "productDetails": {
+      "brandName": "Concept2",
+      "name": "Concept2",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-10-31T15:50:43.579Z",
+    "tags": [
+      "Leisure"
+    ],
+    "images": [
+      "UploadedTwinImages/Concept2_Concept2"
+    ]
+  },
+  {
+    "id": "8492ebe1-2a0b-4f7f-bd85-fe212ce5152a",
+    "displayName": "Telenor Original 4 GB",
+    "productDetails": {
+      "brandName": "",
+      "name": "Telenor Original 4 GB",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": "b0c263f1-59c0-403b-9ba8-c618d4e88d01",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:41:57.806Z",
+    "tags": [
+      "Electronics"
+    ],
+    "images": []
+  },
+  {
+    "id": "50b2da92-3358-4d09-8d7e-a206ed019ede",
+    "displayName": "Puro 0.3 nude deksel iPhone 6/7/8/SE Gen. 2 (sort)",
+    "productDetails": {
+      "brandName": "Puro",
+      "name": "0.3 nude deksel iPhone 6/7/8/SE Gen. 2 (sort)",
+      "color": "Sort",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": "b0c263f1-59c0-403b-9ba8-c618d4e88d01",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:41:57.806Z",
+    "tags": [
+      "Electronics"
+    ],
+    "images": []
+  },
+  {
+    "id": "4ca44555-f618-4266-bfa5-3a254b993928",
+    "displayName": "Apple iPhone SE smarttelefon 128GB (sort)",
+    "productDetails": {
+      "brandName": "Apple",
+      "name": "iPhone SE smarttelefon 128GB (sort)",
+      "color": "Sort",
+      "gender": null,
+      "size": "128 GB"
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": "b0c263f1-59c0-403b-9ba8-c618d4e88d01",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:41:57.806Z",
+    "tags": [
+      "Electronics"
+    ],
+    "images": []
+  },
+  {
+    "id": "48765592-6096-4203-9d65-cc031a739e3c",
+    "displayName": "New SIM",
+    "productDetails": {
+      "brandName": "",
+      "name": "New SIM",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": "b0c263f1-59c0-403b-9ba8-c618d4e88d01",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:41:57.806Z",
+    "tags": [
+      "Electronics"
+    ],
+    "images": []
+  },
+  {
+    "id": "3dad5bd4-880b-47bc-99c1-dc58597172de",
+    "displayName": "Electrolux 600-SERIEN EW6C427P1 TØRKETROMMEL",
+    "productDetails": {
+      "brandName": "Electrolux",
+      "name": "600-SERIEN EW6C427P1 TØRKETROMMEL",
+      "color": "Hvit",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 4999,
+    "quantity": 1,
+    "receiptId": "52653e7b-5b83-4ab8-acf2-594fe00e51fa",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:41:37.729Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": []
+  },
+  {
+    "id": "c8b414c5-78a1-4e43-adbf-f1c5f03d8bc8",
+    "displayName": "Nordic Quality avløpsslange ( 1,4-4 m ) 252003",
+    "productDetails": {
+      "brandName": "",
+      "name": "Nordic Quality avløpsslange ( 1,4-4 m ) 252003",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 209,
+    "quantity": 1,
+    "receiptId": "ba0417a9-2737-46bc-9ad4-8bc3049a6c24",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:41:17.061Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": []
+  },
+  {
+    "id": "b97732e9-d5ff-42fd-8557-9c4956a5d2fb",
+    "displayName": "Siemens kjøleskap/fryser KI86SAFE0 innebygd",
+    "productDetails": {
+      "brandName": "Siemens",
+      "name": "kjøleskap/fryser KI86SAFE0 innebygd",
+      "color": "Hvit",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": "ba0417a9-2737-46bc-9ad4-8bc3049a6c24",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:41:17.061Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": []
+  },
+  {
+    "id": "a2634eee-3c6d-471a-bb20-c2b065d3dc0f",
+    "displayName": "Siemens iQ500 stekeovn HB538ABW6S",
+    "productDetails": {
+      "brandName": null,
+      "name": "Siemens iQ500 stekeovn HB538ABW6S",
+      "color": "",
+      "gender": null,
+      "size": ""
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": 0,
+    "quantity": 1,
+    "receiptId": "ba0417a9-2737-46bc-9ad4-8bc3049a6c24",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:41:17.061Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "39ad951f-8ef3-44bd-9a98-dd666bba198c",
+    "displayName": "iPhone SE smarttelefon 128GB ( hvit )",
+    "productDetails": {
+      "brandName": null,
+      "name": "iPhone SE smarttelefon 128GB ( hvit )",
+      "color": "",
+      "gender": null,
+      "size": ""
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": 0,
+    "quantity": 1,
+    "receiptId": "ba0417a9-2737-46bc-9ad4-8bc3049a6c24",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:41:17.061Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "391b3869-f31e-4d35-bd88-bb15231f338c",
+    "displayName": "Siemens oppvaskmaskin SN65ZX00AE helintegrert",
+    "productDetails": {
+      "brandName": "Siemens",
+      "name": "oppvaskmaskin SN65ZX00AE helintegrert",
+      "color": "Ikke opplyst",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 1,
+    "receiptId": "ba0417a9-2737-46bc-9ad4-8bc3049a6c24",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:41:17.061Z",
+    "tags": [
+      "Hvitevarer"
+    ],
+    "images": []
+  },
+  {
+    "id": "625feaaa-9231-49e2-ac49-318d48027513",
+    "displayName": "Netatmo NWS01-EC",
+    "productDetails": {
+      "brandName": "Netatmo",
+      "name": "NWS01-EC",
+      "color": "Aluminium",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 1495,
+    "quantity": 1,
+    "receiptId": "c098c828-75ee-459e-ac53-8a67b96ca206",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:40:08.024Z",
+    "tags": [
+      "Electronics"
+    ],
+    "images": []
+  },
+  {
+    "id": "3ca75db3-ea06-4236-a01f-0bf49afb945f",
+    "displayName": "Netatmo SMART VÆRSTASJONSBESKYTTELSE",
+    "productDetails": {
+      "brandName": "Netatmo",
+      "name": "SMART VÆRSTASJONSBESKYTTELSE",
+      "color": "Hvit",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 435,
+    "quantity": 1,
+    "receiptId": "c098c828-75ee-459e-ac53-8a67b96ca206",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:40:08.024Z",
+    "tags": [
+      "Electronics"
+    ],
+    "images": []
+  },
+  {
+    "id": "a30de25b-3220-4d7f-902f-9412d67085ff",
+    "displayName": "Nest Google Nest Hub 2. generasjon (chalk)",
+    "productDetails": {
+      "brandName": "Nest",
+      "name": "Google Nest Hub 2. generasjon (chalk)",
+      "color": "Hvit",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 746,
+    "quantity": 1,
+    "receiptId": "64b83b7b-f33e-4e45-b776-7b65ede838c7",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:40:04.129Z",
+    "tags": [
+      "Electronics"
+    ],
+    "images": []
+  },
+  {
+    "id": "392df7d6-62fa-460b-b7fc-ccdcb214902a",
+    "displayName": "Google Chromecast med Google TV",
+    "productDetails": {
+      "brandName": "Google",
+      "name": "Chromecast med Google TV",
+      "color": "Snø",
+      "gender": null,
+      "size": null
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": 639,
+    "quantity": 1,
+    "receiptId": "08431cdd-2d5a-44d8-9e55-eca84d581bfb",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:34:05.194Z",
+    "tags": [
+      "Electronics"
+    ],
+    "images": []
+  },
+  {
+    "id": "da588d78-f53b-4498-aca8-b5236d3f325e",
+    "displayName": "Cura of Sweden CURA PEARL ECO Vektdyne 9 kg",
+    "productDetails": {
+      "brandName": "Cura of Sweden",
+      "name": "CURA PEARL ECO Vektdyne 9 kg",
+      "color": "Hvit",
+      "gender": null,
+      "size": "135x200"
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": 898,
+    "quantity": 1,
+    "receiptId": "c0c0f450-e69a-46e8-b87d-abe1c9ebf0b2",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:29:34.406Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "0b09e1bb-a94d-497d-be74-ef1d447b4189",
+    "displayName": "Cura of Sweden CURA PEARL ECO Vektdyne 11 kg",
+    "productDetails": {
+      "brandName": "Cura of Sweden",
+      "name": "CURA PEARL ECO Vektdyne 11 kg",
+      "color": "Hvit",
+      "gender": null,
+      "size": "135x200"
+    },
+    "archiveStatus": "OTHER",
+    "isInTrash": false,
+    "currency": null,
+    "price": 1796,
+    "quantity": 1,
+    "receiptId": "c0c0f450-e69a-46e8-b87d-abe1c9ebf0b2",
+    "userNote": null,
+    "createdAt": "2023-10-17T14:29:34.406Z",
+    "tags": null,
+    "images": []
+  },
+  {
+    "id": "b061d3e2-1e4e-457b-a61f-6ad986c591d7",
+    "displayName": " Colonial  Chair",
+    "productDetails": {
+      "brandName": "",
+      "name": " Colonial  Chair",
+      "color": "",
+      "gender": "",
+      "size": ""
+    },
+    "archiveStatus": null,
+    "isInTrash": false,
+    "currency": null,
+    "price": null,
+    "quantity": 2,
+    "receiptId": null,
+    "userNote": null,
+    "createdAt": "2023-10-16T14:13:55.443Z",
+    "tags": [
+      "Møbler - Stue",
+      "Home"
+    ],
+    "images": [
+      "UploadedTwinImages/_Colonial__Chair"
+    ]
+  }
+]

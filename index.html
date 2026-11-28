@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Digital Twins Inventar</title>
+
+<style>
+
+:root{
+  --primary:#2563eb;
+  --card:#ffffff;
+  --bg:#f5f7fa;
+  --text:#1f2937;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:Segoe UI, Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+header{
+  background:var(--primary);
+  color:white;
+  padding:20px;
+}
+
+h1{
+  margin:0;
+}
+
+.container{
+  max-width:1400px;
+  margin:auto;
+  padding:20px;
+}
+
+.controls{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:20px;
+}
+
+input,select{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:8px;
+}
+
+input{
+  flex:1;
+  min-width:250px;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+  margin-bottom:25px;
+}
+
+.stat-card{
+  background:white;
+  border-radius:12px;
+  padding:20px;
+  box-shadow:0 2px 5px rgba(0,0,0,.08);
+}
+
+.stat-card h2{
+  margin:0;
+  color:var(--primary);
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 3px 8px rgba(0,0,0,.08);
+  transition:0.2s;
+}
+
+.card:hover{
+  transform:translateY(-3px);
+}
+
+.image{
+  height:220px;
+  background:#ececec;
+  overflow:hidden;
+}
+
+.image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.image-placeholder{
+  height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#888;
+}
+
+.card-body{
+  padding:16px;
+}
+
+.card-title{
+  font-size:18px;
+  font-weight:600;
+}
+
+.meta{
+  color:#666;
+  margin-top:6px;
+}
+
+.price{
+  margin-top:12px;
+  font-size:22px;
+  font-weight:bold;
+  color:#16a34a;
+}
+
+.tags{
+  margin-top:10px;
+}
+
+.tag{
+  display:inline-block;
+  padding:4px 8px;
+  margin:2px;
+  border-radius:20px;
+  background:#dbeafe;
+  color:#1e40af;
+  font-size:12px;
+}
+
+@media(max-width:600px){
+
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  .controls{
+    flex-direction:column;
+  }
+
+#newItemBtn{
+    padding:10px 16px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    font-weight:600;
+}
+
+#newItemBtn:hover{
+    background:#1d4ed8;
+}
+
+#editor{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:20px;
+    box-shadow:0 2px 6px rgba(0,0,0,.1);
+}
+
+#editor input{
+    display:block;
+    width:100%;
+    margin-bottom:10px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Digital Twins Inventar</h1>
+</header>
+
+<div class="container">
+
+  <div class="controls">
+      <input
+         id="search"
+         type="text"
+         placeholder="Søk etter produkt, merke eller kategori">
+
+      <select id="categoryFilter">
+          <option value="">Alle kategorier</option>
+      </select>
+
+      <select id="sortFilter">
+          <option value="name">Sorter navn</option>
+          <option value="priceDesc">Pris høy-lav</option>
+          <option value="priceAsc">Pris lav-høy</option>
+      </select>
+
+      <button id="newItemBtn">
+         ➕ Registrering
+      </button>
+	  
+	  <button onclick="exportInventory()">
+		  Eksporter inventar
+	  </button>
+  
+</div>
+
+  <div class="stats">
+
+      <div class="stat-card">
+          <div>Produkter</div>
+          <h2 id="countProducts">0</h2>
+      </div>
+
+      <div class="stat-card">
+          <div>Total verdi</div>
+          <h2 id="totalValue">0 kr</h2>
+      </div>
+
+      <div class="stat-card">
+          <div>Kategorier</div>
+          <h2 id="countCategories">0</h2>
+      </div>
+
+  </div>
+
+<div id="editor" style="display:none;">
+
+    <h2>Registrering</h2>
+
+    <input id="newName"
+           placeholder="Produktnavn">
+
+    <input id="newBrand"
+           placeholder="Merke">
+
+    <input id="newPrice"
+           type="number"
+           placeholder="Pris">
+
+    <input id="newQuantity"
+           type="number"
+           value="1">
+    <input id="newCategory"
+       placeholder="Kategori">
+
+    <input id="newImage"
+           type="file"
+           accept="image/*">
+		   
+    <input
+    id="newImageName"
+    placeholder="Bildenavn uten .jpg">
+	
+	<input
+    id="newReceipt"
+    placeholder="PDF-kvittering">
+
+    <br><br>
+	
+	<img
+        id="imagePreview"
+        style="
+           max-width:200px;
+           max-height:200px;
+           display:none;
+           border:1px solid #ccc;
+        ">
+	
+    <button onclick="saveItem()">
+        Lagre
+    </button>
+
+</div>
+
+  <div class="grid" id="productGrid"></div>
+
+</div>
+
+<script>
+
+let inventory = [];
+let currentEditId = null;
+let currentImage = "";
+
+const imageExtensions = [
+  ".jpg",
+  ".jpeg",
+  ".png",
+  ".webp",
+  ".gif"
+];
+
+const savedInventory =
+    localStorage.getItem("inventory");
+
+fetch("DigitalTwins.json")
+  .then(r => r.json())
+  .then(data => {
+
+      inventory = 
+	  savedInventory
+          ? JSON.parse(savedInventory)
+          : data;
+
+      buildCategories(inventory);
+      updateStats(inventory);
+      filterData();
+	 
+    });
+
+
+function tryNextImage(img){
+
+    let index = parseInt(img.dataset.index);
+
+    index++;
+
+    if(index >= imageExtensions.length){
+
+        img.outerHTML =
+          '<div class="image-placeholder">Ingen bilde</div>';
+
+        return;
+    }
+
+    img.dataset.index = index;
+
+    img.src =
+      img.dataset.base +
+      imageExtensions[index];
+}
+      
+
+function buildCategories(data){
+
+    const categories = new Set();
+
+    data.forEach(item => {
+
+        if(item.tags){
+
+            item.tags.forEach(t =>
+                categories.add(t)
+            );
+
+        }
+
+    });
+
+    const select =
+      document.getElementById("categoryFilter");
+
+    [...categories]
+      .sort()
+      .forEach(cat => {
+
+         const option =
+            document.createElement("option");
+
+         option.value = cat;
+         option.textContent = cat;
+
+         select.appendChild(option);
+
+      });
+
+    document.getElementById(
+      "countCategories"
+    ).textContent = categories.size;
+}
+
+function updateStats(data){
+
+    document.getElementById(
+      "countProducts"
+    ).textContent = data.length;
+
+    let total = 0;
+
+    data.forEach(i => {
+
+       if(i.price){
+
+          total +=
+             i.price * (i.quantity || 1);
+
+       }
+
+    });
+
+    document.getElementById(
+      "totalValue"
+    ).textContent =
+      total.toLocaleString("no-NO") + " kr";
+}
+
+
+
+function createImageHtml(item) {
+
+    if (!item.images || item.images.length === 0) {
+        return `
+            <div class="image-placeholder">
+                Ingen bilde
+            </div>
+        `;
+    }
+
+    const image = item.images[0];
+
+    // Nye opplastede bilder
+    if (image.startsWith("data:image")) {
+
+        return `
+            <img
+                src="${image}"
+				onclick="showImage(this.src)"
+                style="width:100%;height:100%;object-fit:cover;">
+	fit:cover;cursor:pointer;")
+        `;
+    }
+
+    // Opprinnelige bilder
+    return `
+        <img
+            src="${image}.jpg"
+            data-base="${image}"
+            data-index="0"
+			onclick="showImage(this.src)"
+            onerror="tryNextImage(this)"
+            style="width:100%;height:100%;object-fit:cover;cursor:pointer;">
+    `;
+}
+
+function tryNextImage(img) {
+
+  let index = Number(img.dataset.index) + 1;
+
+  if (index >= imageExtensions.length) {
+    img.outerHTML =
+      '<div class="image-placeholder">Ingen bilde</div>';
+    return;
+  }
+
+  img.dataset.index = index;
+  img.src =
+    img.dataset.base +
+    imageExtensions[index];
+}
+
+function renderProducts(data){
+
+    const container =
+      document.getElementById("productGrid");
+
+    container.innerHTML = "";
+
+    data.forEach(item => {
+
+	     console.log(
+           "Rendering:",
+           item.displayName,
+           item.images
+         );
+
+        const brand =
+          item.productDetails?.brandName || "";
+
+        const color =
+          item.productDetails?.color || "";
+
+        const tags =
+          item.tags || [];
+
+	const category =
+           tags.length > 0
+             ? tags.join(", ")
+             : "";
+	
+        const price =
+          item.price
+          ? item.price.toLocaleString("no-NO")+" kr"
+          : "Ikke registrert";
+    
+        const html = `
+
+        <div class="card">
+
+            <div class="image">
+    		${createImageHtml(item)}
+	</div>
+
+            <div class="card-body">
+
+                <div class="card-title">
+                    ${item.displayName}
+                </div>
+
+                <div class="meta">
+                    ${brand}
+                </div>
+
+                <div class="meta">
+                    ${color}
+                </div>
+
+		<div class="meta">
+    		    ${category}
+		</div>
+
+                <div class="meta">
+                    Antall:
+                    ${item.quantity || 1}
+                </div>
+
+                <div class="price">
+                    ${price}
+                </div>
+
+		<button onclick="editItem('${item.id}')">
+    		   Rediger
+		</button>
+
+		<button onclick="deleteItem('${item.id}')">
+    		   Slett
+		</button>
+		
+		
+		${item.receiptFile
+			? `
+				<div>
+				   <a href="${item.receiptFile}"
+                      target="_blank">
+                      📄 Kvittering
+                   </a>
+				</div>
+      `
+    : ""
+}
+                <div class="tags">
+                    ${tags.map(t =>
+                       `<span class="tag">${t}</span>`
+                     ).join("")}
+                </div>
+
+            </div>
+
+        </div>
+        `;
+
+	    if(item.displayName === "Torsdag"){
+           console.log(html);
+}
+
+        container.insertAdjacentHTML(
+           "beforeend",
+           html
+        );
+
+    });
+	
+}
+
+function filterData(){
+
+    let filtered =
+      [...inventory];
+
+    const search =
+      document
+      .getElementById("search")
+      .value
+      .toLowerCase();
+
+    const category =
+      document
+      .getElementById("categoryFilter")
+      .value;
+
+    const sort =
+      document
+      .getElementById("sortFilter")
+      .value;
+
+    filtered = filtered.filter(item => {
+
+        const text =
+          JSON.stringify(item)
+           .toLowerCase();
+
+        const categoryMatch =
+           !category ||
+           (item.tags &&
+            item.tags.includes(category));
+
+        return text.includes(search)
+          && categoryMatch;
+
+    });
+
+    if(sort === "priceDesc"){
+
+        filtered.sort((a,b)=>
+            (b.price||0)-(a.price||0)
+        );
+
+    }
+    else if(sort === "priceAsc"){
+
+        filtered.sort((a,b)=>
+            (a.price||0)-(b.price||0)
+        );
+
+    }
+    else{
+
+        filtered.sort((a,b)=>
+            (a.displayName||"")
+            .localeCompare(
+              b.displayName||""
+            )
+        );
+
+    }
+
+const filteredValue =
+        filtered.reduce(
+            (sum, item) =>
+                sum + (Number(item.price) || 0),
+            0
+        );
+
+    document.getElementById("totalValue")
+        .textContent =
+        filteredValue.toLocaleString(
+            "no-NO",
+            {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            }
+        ) + " kr";
+
+	document.getElementById("countProducts")
+        .textContent =
+        filtered.length;
+
+    renderProducts(filtered);
+}
+
+document
+  .getElementById("search")
+  .addEventListener("input",
+    filterData
+);
+
+document
+  .getElementById("categoryFilter")
+  .addEventListener("change",
+    filterData
+);
+
+document
+  .getElementById("sortFilter")
+  .addEventListener("change",
+    filterData
+);
+
+document
+  .getElementById("newItemBtn")
+  .addEventListener("click", () => {
+
+      document
+         .getElementById("editor")
+         .style.display = "block";
+
+  });
+document
+  .getElementById("newImage")
+  .addEventListener("change", function(){
+
+        const file = this.files[0];
+
+        if(!file) return;
+
+        const reader = new FileReader();
+
+        reader.onload = function(e){
+
+            currentImage = e.target.result;
+			
+            const preview =
+                document.getElementById(
+                    "imagePreview"
+                );
+
+            preview.src = currentImage;
+            preview.style.display = "block";
+        };
+
+        reader.readAsDataURL(file);
+    });
+
+function saveItem() {
+
+    if(currentEditId){
+
+        const item =
+            inventory.find(
+                x => String(x.id) === String(currentEditId)
+            );
+
+        if(item){
+
+            item.displayName =
+                document.getElementById("newName").value;
+
+            item.price =
+                Number(
+                    document.getElementById("newPrice").value
+                );
+
+            item.quantity =
+                Number(
+                    document.getElementById("newQuantity").value
+                );
+
+            if(!item.productDetails){
+    	        item.productDetails = {};
+            }
+
+            if(!item.productDetails){
+                item.productDetails = {};
+	    }
+
+	    item.productDetails.brandName =
+                document.getElementById("newBrand").value;
+
+	    item.tags = [
+    	        document.getElementById("newCategory").value
+	    ]
+               .filter(x => x);
+
+		const imageName =
+				document.getElementById("newImageName").value
+        .trim();
+
+		if(imageName){
+
+			item.images = [
+				"UploadedTwinImages/" + imageName
+			];
+		}
+				
+		const receipt =
+	  		    document.getElementById("newReceipt").value
+        .trim();
+
+		if(receipt){
+
+		    item.receiptFile = 
+			     "Receipts/" + receipt + ".pdf";
+		}
+
+	    localStorage.setItem(
+                "inventory",
+                JSON.stringify(inventory)
+            );
+
+            updateStats(inventory);
+            filterData();
+
+			resetEditor();
+
+            currentEditId = null;
+
+	    console.log("Oppdatert objekt:", item);
+
+            alert("Produkt oppdatert");
+
+            return;
+        }
+    }
+
+    const item = {
+
+        id: String(Date.now()),
+
+        displayName:
+            document.getElementById("newName").value,
+
+        quantity:
+            Number(
+                document.getElementById("newQuantity").value
+            ),
+
+        price:
+            Number(
+                document.getElementById("newPrice").value
+            ),
+
+        productDetails: {
+            brandName:
+                document.getElementById("newBrand").value
+        },
+
+        tags: [
+    	    document.getElementById("newCategory").value
+	].filter(x => x),
+
+        images:
+    document.getElementById("newImageName").value
+        ? [
+            "UploadedTwinImages/" +
+            document.getElementById("newImageName").value
+          ]
+        : []
+    };
+
+    inventory.push(item);
+
+    localStorage.setItem(
+        "inventory",
+        JSON.stringify(inventory)
+    );
+
+    updateStats(inventory);
+    filterData();
+
+    alert("Registrering lagret");
+
+	resetEditor();
+}
+
+function resetEditor(){
+
+    currentEditId = null;
+    currentImage = "";
+
+    document.getElementById("newName").value = "";
+    document.getElementById("newBrand").value = "";
+    document.getElementById("newCategory").value = "";
+    document.getElementById("newPrice").value = "";
+    document.getElementById("newQuantity").value = 1;
+    document.getElementById("newImage").value = "";
+	document.getElementById("newImageName").value = "";
+	document.getElementById("newReceipt").value = "";
+
+    const preview =
+        document.getElementById("imagePreview");
+
+    preview.src = "";
+    preview.style.display = "none";
+}
+
+function deleteItem(id){
+
+    alert("Sletter ID: " + id);
+
+    inventory = inventory.filter(
+        x => String(x.id) !== String(id)
+    );
+
+    updateStats(inventory);
+    filterData();
+
+	resetEditor();
+
+    localStorage.setItem(
+        "inventory",
+        JSON.stringify(inventory)
+    );
+
+}
+
+function showImage(src){
+
+    window.open(
+        src,
+        "_blank"
+    );
+}
+
+function exportInventory(){
+
+    const data =
+        localStorage.getItem("inventory");
+
+    const blob = new Blob(
+        [data],
+        { type: "application/json" }
+    );
+
+    const a =
+        document.createElement("a");
+
+    a.href =
+        URL.createObjectURL(blob);
+
+    const today =
+        new Date()
+            .toISOString()
+            .substring(0,10);
+
+    a.download =
+        "inventory_backup_" +
+        today +
+        ".json";
+
+    a.click();
+
+    URL.revokeObjectURL(a.href);
+}
+
+function editItem(id){
+ 
+    currentEditId = id;
+  
+    const item =
+        inventory.find(
+            x => String(x.id) === String(id)
+        );
+
+    alert(
+        item
+        ? "Objekt funnet"
+        : "Objekt IKKE funnet"
+    );
+
+    if(!item){
+        alert("Fant ikke registreringen");
+        return;
+    }
+
+    currentEditId = id;
+
+    document.getElementById("editor")
+        .style.display = "block";
+
+    document.getElementById("editor")
+        .scrollIntoView({
+            behavior: "smooth"
+        });
+
+    document.getElementById("newName")
+        .value = item.displayName || "";
+
+    document.getElementById("newBrand")
+        .value =
+        item.productDetails?.brandName || "";
+
+    document.getElementById("newCategory")
+        .value =
+        item.tags?.[0] || "";     
+
+    document.getElementById("newPrice")
+        .value = item.price || "";
+
+    document.getElementById("newQuantity")
+        .value = item.quantity || 1;
+		
+	if(item.images && item.images.length > 0){
+
+        currentImage = item.images[0];
+
+        const preview =
+            document.getElementById(
+               "imagePreview"
+        );
+
+        preview.src = currentImage;
+        preview.style.display = "block";
+
+    }else{
+
+    document.getElementById(
+        "imagePreview"
+    ).style.display = "none";
+}
+}
+
+</script>
+
+</body>
+</html>
